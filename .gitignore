@@ -20,6 +20,7 @@ __pycache__/
 /prompt_md/
 /EECS453_Proposal.pdf
 /Project_Guideline.pdf
+/log/Project_Guideline.pdf
 
 # Generated data and local experiment runs
 /results/deezer-small/
