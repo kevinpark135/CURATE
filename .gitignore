@@ -1,9 +1,22 @@
+# Local environment and editor settings
+.env
+.env.*
+!.env.example
+/.vscode/settings.json
 .DS_Store
 .venv/
 __pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
 .matplotlib/
-data/
-vendor/
+
+# Local datasets, dependencies, and reference copies
+/data/
+/vendor/
 /example/
+
+# Generated data and local experiment runs
 /results/kgrec/prepared/*
 !/results/kgrec/prepared/config.json
+/results/local/
+/results/**/*-rerun/
