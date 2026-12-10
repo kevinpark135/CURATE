@@ -26,6 +26,15 @@ LABEL_COUNTS = (
 )
 
 
+def sample_catalog(eligible, size, seed, nested=False):
+    rng = np.random.default_rng(seed)
+    if not nested:
+        return rng.choice(eligible, size, replace=False)
+    first = rng.choice(eligible, 100, replace=False)
+    remaining = rng.permutation(np.setdiff1d(eligible, first))
+    return np.concatenate((first, remaining))[:size]
+
+
 @contextmanager
 def legacy_rng(stream):
     """Give a pinned upstream call its own NumPy RandomState stream."""
@@ -149,7 +158,8 @@ def run_baseline(args):
     stream_names += [f"feedback/{name}" for name in POLICIES]
     streams = np.random.SeedSequence(args.seed).spawn(len(stream_names))
     seeds = {name: int(stream.generate_state(1)[0]) for name, stream in zip(stream_names, streams)}
-    catalog = np.random.default_rng(seeds["catalog"]).choice(eligible, args.catalog_size, replace=False)
+    nested = getattr(args, "nested_catalog", False)
+    catalog = sample_catalog(eligible, args.catalog_size, seeds["catalog"], nested)
     schedule = np.random.default_rng(seeds["users"]).integers(len(contexts), size=(args.rounds, args.users_per_round))
 
     coefficients = track_coefficients(features["track_features"][catalog], calibration["intercept"])
@@ -205,6 +215,7 @@ def run_baseline(args):
         "seed": args.seed,
         "rng_seeds": seeds,
         "catalog_size": args.catalog_size,
+        "catalog_sampling": "nested-legacy100-v1" if nested else "direct",
         "catalog_track_ids": features["track_ids"][catalog].tolist(),
         "catalog_feature_rows": catalog.tolist(),
         "user_pool_size": len(contexts),
@@ -238,6 +249,8 @@ if __name__ == "__main__":
     parser.add_argument("--features", type=Path, default=FEATURES)
     parser.add_argument("--calibration", type=Path, default=CALIBRATION)
     parser.add_argument("--catalog-size", type=int, default=100)
+    parser.add_argument("--nested-catalog", action="store_true")
+    parser.add_argument("--record-peak-rss", action="store_true")
     parser.add_argument("--users-per-round", type=int, default=100)
     parser.add_argument("--rounds", type=int, default=100)
     parser.add_argument("--seed", type=int, default=453)
@@ -251,3 +264,7 @@ if __name__ == "__main__":
     if args.output.exists():
         parser.error(f"Run directory already exists at {args.output}")
     run_baseline(args)
+    if args.record_peak_rss and platform.system() in ("Darwin", "Linux"):
+        import resource
+        peak = resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        print(f"peak_rss_bytes={peak if platform.system() == 'Darwin' else peak * 1024}")

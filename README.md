@@ -1,6 +1,6 @@
 # CURATE
 
-CURATE adapts Deezer's carousel recommender from playlists to KGRec-music tracks. It compares Random, pessimistic Segment Thompson Sampling, and pessimistic per-arm Linear Thompson Sampling. The saved experiments include the Deezer playlist baseline and KGRec track pilots at four feedback observation rates.
+CURATE adapts Deezer's carousel recommender from playlists to KGRec-music tracks. It compares Random, pessimistic Segment Thompson Sampling, and pessimistic per-arm Linear Thompson Sampling. The [main experiment results](results/README.md) cover four catalog sizes and four feedback observation rates. Earlier baseline and pilot outputs are retained locally.
 
 ## Environment and data
 
@@ -83,7 +83,7 @@ Pinned Deezer code computes the 12-slot carousel oracle and draws one independen
 
 ## Saved track pilot
 
-Seed 453 selected 100 tracks and drew 100 user sessions each round for 100 rounds at `q = 1.0`. The fitted intercept was −3.376894, and the mean pair probability in the sampled catalog was 0.099208. The three policies shared the same user schedule and catalog. [Calibration](results/kgrec/track-calibration.json) · [Experiment settings](results/kgrec/track-baseline/config.json)
+Seed 453 selected 100 tracks and drew 100 user sessions each round for 100 rounds at `q = 1.0`. The fitted intercept was −3.376894, and the mean pair probability in the sampled catalog was 0.099208. The three policies shared the same user schedule and catalog. [Calibration](results/kgrec/track-calibration.json)
 
 | Policy | Final cumulative regret | Realized clicks |
 | --- | ---: | ---: |
@@ -91,7 +91,7 @@ Seed 453 selected 100 tracks and drew 100 user sessions each round for 100 round
 | Segment TS (Pessimistic) | 1,024.891 | 7,974 |
 | Random | 1,817.891 | 7,181 |
 
-The 12 regression tests cover calibration, catalog-limited oracle rewards, carousel updates, and upstream policy corrections. The two same-seed smoke runs matched for the user schedule, diagnostics, regret curves, and plot. The pilot and verifier checked regret against round-level oracle and reward totals. The synthetic environment shares Linear TS's logistic form, which may favor that learner with enough feedback. The ordering is specific to this single-seed simulation. [Plot](results/kgrec/track-baseline/cumulative_regret.png) · [Aggregate results](results/kgrec/track-baseline/summary.json) · [Per-round diagnostics](results/kgrec/track-baseline/per_round.json)
+The 12 regression tests cover calibration, catalog-limited oracle rewards, carousel updates, and upstream policy corrections. The two same-seed smoke runs matched for the user schedule, diagnostics, regret curves, and plot. The pilot and verifier checked regret against round-level oracle and reward totals. The synthetic environment shares Linear TS's logistic form, which may favor that learner with enough feedback. The ordering is specific to this single-seed simulation.
 
 ## Run the sparse feedback pilot
 
@@ -121,9 +121,23 @@ for spec in 1:q100 .5:q050 .25:q025 .1:q010; do
     --feedback-rate "${spec%:*}" --output "$pilot/${spec#*:}"
 done
 .venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py "$pilot/q100" \
-  --reference results/kgrec/track-baseline \
   --compare "$pilot/q050" --compare "$pilot/q025" --compare "$pilot/q010"
 .venv/bin/python -W error::RuntimeWarning -m experiments.summarize_sparse_feedback "$pilot"
 ```
 
-With the original local Milestone 2 smoke artifacts available, add `--reference results/kgrec/track-baseline-smoke` to the `q100` smoke verification. The recorded run passed this exact comparison as well as the comparison to the checked-in full pilot baseline. [Four-rate table](results/kgrec/sparse-feedback-pilot/comparison.md) · [Regret by round](results/kgrec/sparse-feedback-pilot/regret_by_round.png) · [Final regret by rate](results/kgrec/sparse-feedback-pilot/final_regret_by_rate.png)
+With the original local Milestone 2 artifacts available, add `--reference results/kgrec/track-baseline-smoke` to the `q100` smoke verification or `--reference results/kgrec/track-baseline` to the full pilot verification. The recorded runs passed both exact comparisons.
+
+## Run the reduced main experiment
+
+The approved sweep uses 100, 500 and 1,000 tracks, all four observation rates, seeds 453–457, and 500 rounds with 100 user draws each. Catalogs are nested within each seed. The runner uses one thread and runs cases sequentially. It verifies each configuration before publishing it. Running the same command again skips verified, unchanged outputs and quarantines incomplete runs.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+.venv/bin/python -W error::RuntimeWarning -m unittest discover -s tests -v
+.venv/bin/python -W error::RuntimeWarning -m experiments.run_main_experiment --benchmark
+.venv/bin/python -W error::RuntimeWarning -m experiments.run_main_experiment
+```
+
+Add `--core-only` to run or resume the 100- and 500-track conditions first. Run without that flag to include the remaining 1,000-track cases. Use `--summary-only` to regenerate summaries from verified cases, or `--dry-run` to see the manifest. Results are local under `results/local/main-experiment/`. The runner saves wall time and peak RSS, per-seed and paired regret at rounds 100, 250 and 500, point estimates and seed-level 95% Student t intervals, and final regret figures in PNG and PDF.
+
+Run `.venv/bin/python -W error::RuntimeWarning -m experiments.run_larger_catalog --catalog-size 2500` to add one larger nested catalog with the same seeds, rates, and horizon. Its 20 configurations and summary are saved separately under `results/local/main-experiment-2500/`. Repeat the command to resume verified runs.

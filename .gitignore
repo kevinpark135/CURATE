@@ -24,8 +24,11 @@ __pycache__/
 
 # Generated data and local experiment runs
 /results/deezer-small/
+/results/deezer-full-pool/
 /results/kgrec/prepared/
+/results/kgrec/track-baseline/
 /results/kgrec/track-baseline-smoke/
 /results/kgrec/track-baseline-smoke-repeat/
+/results/kgrec/sparse-feedback-pilot/
 /results/local/
 /results/**/*-rerun/

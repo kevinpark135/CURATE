@@ -58,7 +58,15 @@ def verify_run(path, feature_path):
         children = np.random.SeedSequence(config["seed"]).spawn(len(names))
         assert seeds == {name: int(child.generate_state(1)[0]) for name, child in zip(names, children)}
         assert len(set(seeds.values())) == len(names)
-        assert_array_equal(catalog, np.random.default_rng(seeds["catalog"]).choice(eligible, len(catalog), replace=False))
+        rng = np.random.default_rng(seeds["catalog"])
+        method = config.get("catalog_sampling", "direct")
+        if method == "nested-legacy100-v1":
+            first = rng.choice(eligible, 100, replace=False)
+            expected = np.concatenate((first, rng.permutation(np.setdiff1d(eligible, first))))[:len(catalog)]
+        else:
+            assert method == "direct"
+            expected = rng.choice(eligible, len(catalog), replace=False)
+        assert_array_equal(catalog, expected)
         assert_array_equal(features["track_ids"][catalog], config["catalog_track_ids"])
         x = features["user_context"][:, :-1]
         assert_array_equal(schedule, np.random.default_rng(seeds["users"]).integers(len(x), size=(horizon, batch)))

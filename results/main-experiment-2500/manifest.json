@@ -1,0 +1,157 @@
+{
+  "inputs": {
+    "features": "622fdec4e8704fd6498350b6f03a17306b9b07027a1a5396c018036cec6a13a9",
+    "calibration": "b39d92d972a73d86d458170141edc39c177eeeae61e2f66970b07b9297597388",
+    "upstream": "d98ff3b7dd1e19e102f52de147e53ae6339b9f5a",
+    "source": {
+      "experiments/run_larger_catalog.py": "67840cc1bb06742407bcdda9df65f25a2f512d075f2f6da8492ec4a5e4d24b46",
+      "experiments/run_main_experiment.py": "9cdf55b55349b499b1fc4c7df312feff38595c579853d21be3e83a66cba31327",
+      "experiments/kgrec_baseline.py": "27aa4e31d8cfb6e7fc2b5119c08d84c90bad71746e804f082f5fe1b7f03644b8",
+      "experiments/track_policies.py": "aad79b34b2f3702b13c2e6fd23e7e83c1735419e6cc2a0e31252312ab33ed2db",
+      "kgrec/track_model.py": "4267c44b5549dd8ec4ed1d77ed4c9b43efdc4209351c2c9f1f33b532aa60337c",
+      "tests/verify_track_runs.py": "3509b13c23988ca589de7bdddcbeb3efaea6f8317694c166ac63824cef03824a"
+    }
+  },
+  "cases": [
+    {
+      "id": "m2500-s453-q100",
+      "catalog": 2500,
+      "rate": 1.0,
+      "seed": 453,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s453-q050",
+      "catalog": 2500,
+      "rate": 0.5,
+      "seed": 453,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s453-q025",
+      "catalog": 2500,
+      "rate": 0.25,
+      "seed": 453,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s453-q010",
+      "catalog": 2500,
+      "rate": 0.1,
+      "seed": 453,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s454-q100",
+      "catalog": 2500,
+      "rate": 1.0,
+      "seed": 454,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s454-q050",
+      "catalog": 2500,
+      "rate": 0.5,
+      "seed": 454,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s454-q025",
+      "catalog": 2500,
+      "rate": 0.25,
+      "seed": 454,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s454-q010",
+      "catalog": 2500,
+      "rate": 0.1,
+      "seed": 454,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s455-q100",
+      "catalog": 2500,
+      "rate": 1.0,
+      "seed": 455,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s455-q050",
+      "catalog": 2500,
+      "rate": 0.5,
+      "seed": 455,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s455-q025",
+      "catalog": 2500,
+      "rate": 0.25,
+      "seed": 455,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s455-q010",
+      "catalog": 2500,
+      "rate": 0.1,
+      "seed": 455,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s456-q100",
+      "catalog": 2500,
+      "rate": 1.0,
+      "seed": 456,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s456-q050",
+      "catalog": 2500,
+      "rate": 0.5,
+      "seed": 456,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s456-q025",
+      "catalog": 2500,
+      "rate": 0.25,
+      "seed": 456,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s456-q010",
+      "catalog": 2500,
+      "rate": 0.1,
+      "seed": 456,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s457-q100",
+      "catalog": 2500,
+      "rate": 1.0,
+      "seed": 457,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s457-q050",
+      "catalog": 2500,
+      "rate": 0.5,
+      "seed": 457,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s457-q025",
+      "catalog": 2500,
+      "rate": 0.25,
+      "seed": 457,
+      "rounds": 500
+    },
+    {
+      "id": "m2500-s457-q010",
+      "catalog": 2500,
+      "rate": 0.1,
+      "seed": 457,
+      "rounds": 500
+    }
+  ]
+}
