@@ -1,6 +1,6 @@
-# EECS 453 contextual bandits for track recommendation
+# CURATE
 
-This project studies how feedback availability affects Random, Segment TS (Pessimistic), and per-arm Linear TS (Pessimistic). The workspace contains Deezer's playlist baseline and a KGRec-music track pilot with complete eligible feedback.
+CURATE adapts Deezer's carousel recommender from playlists to KGRec-music tracks. It compares Random, pessimistic Segment Thompson Sampling, and pessimistic per-arm Linear Thompson Sampling. The saved experiments cover the Deezer playlist baseline and the KGRec track pilot with complete eligible feedback.
 
 ## Environment and data
 
@@ -47,32 +47,48 @@ The original code uses 12 carousel slots, 3 initially visible slots, a Beta(1, 9
 
 The published archive yielded 5,199 users, 8,640 tracks, and 751,531 observed positives. It has 401 tracks with absent tag files and 311 with empty tag files. The 64-tag vocabulary represents 7,428 tracks. The split yielded 603,313 profile pairs and 148,218 held-out pairs.
 
+On the verified macOS setup, scikit-learn emitted matrix multiplication warnings during K-means. The final cluster centers and inertia were finite. The resulting inputs passed the baseline validation tests.
+
 ## Run the KGRec track baseline
 
-Run from the project root after preprocessing. Calibration is shared by the smoke and pilot runs. The calibration command creates the default JSON on a fresh workspace. Use the saved calibration if that file already exists and choose fresh output directories when rerunning the smoke or pilot.
+Run from the project root after preprocessing. Generate a calibration for your local feature archive and reuse it for the smoke test and pilot. The checked-in calibration records the original run. Each command that writes results uses a new directory or file under `results/local/`.
 
 ```bash
 export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
-.venv/bin/python -W error::RuntimeWarning -m kgrec.track_model
+.venv/bin/python -W error::RuntimeWarning -m kgrec.track_model \
+  --output results/local/track-calibration.json
 .venv/bin/python -W error::RuntimeWarning -m unittest discover -s tests -v
 
 .venv/bin/python -W error::RuntimeWarning -m experiments.kgrec_baseline \
+  --calibration results/local/track-calibration.json \
   --catalog-size 24 --users-per-round 8 --rounds 5 --seed 453 \
-  --output results/kgrec/track-baseline-smoke
+  --output results/local/track-baseline-smoke
 .venv/bin/python -W error::RuntimeWarning -m experiments.kgrec_baseline \
+  --calibration results/local/track-calibration.json \
   --catalog-size 24 --users-per-round 8 --rounds 5 --seed 453 \
-  --output results/kgrec/track-baseline-smoke-repeat
+  --output results/local/track-baseline-smoke-repeat
 .venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py \
-  results/kgrec/track-baseline-smoke --repeat results/kgrec/track-baseline-smoke-repeat
+  results/local/track-baseline-smoke --repeat results/local/track-baseline-smoke-repeat
 
 .venv/bin/python -W error::RuntimeWarning -m experiments.kgrec_baseline \
+  --calibration results/local/track-calibration.json \
   --catalog-size 100 --users-per-round 100 --rounds 100 --seed 453 \
-  --output results/kgrec/track-baseline
-.venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py results/kgrec/track-baseline
+  --output results/local/track-baseline
+.venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py results/local/track-baseline
 ```
 
 The synthetic environment uses `theta_i = [alpha * v_i, b]` with `alpha = log(4) / 0.5`. The shared intercept sets a 10% mean latent response probability over all 38,618,172 eligible user–track pairs. Policies receive their own contexts or segment IDs and the eligible simulated labels. KGRec's held-out positives are used only for a ranking check against sampled eligible unlabeled tracks.
 
-Pinned Deezer code computes the 12-slot carousel oracle and draws one independent latent Bernoulli outcome per slot, retaining the first success. Both track TS policies train through the first positive, or on the first three zero labels when there is no positive. The track-only adapter corrects the zero-row detection and shuffles each user's first three recommendations within their own row. The paper's Section 2.4 instead includes all initially visible slots after an early positive. Milestone 2 uses the early stopping convention specified in its design. Pessimistic refers to the priors. Updates exclude unseen slots. [Pinned Deezer policies](https://github.com/deezer/carousel_bandits/blob/d98ff3b7dd1e19e102f52de147e53ae6339b9f5a/policies.py) · [Deezer paper](https://arxiv.org/abs/2009.06546).
+Pinned Deezer code computes the 12-slot carousel oracle and draws one independent latent Bernoulli outcome per slot, retaining the first success. Both track TS policies train through the first positive, or on the first three zero labels when there is no positive. The track-only adapter detects the positive in the binary rewards before converting labels for Linear TS and shuffles each user's first three recommendations within their own row. The paper's Section 2.4 includes all initially visible slots after an early positive. The track pilot uses first-success stopping for updates. Pessimistic refers to the priors. Updates exclude unseen slots. [Pinned Deezer policies](https://github.com/deezer/carousel_bandits/blob/d98ff3b7dd1e19e102f52de147e53ae6339b9f5a/policies.py) · [Deezer paper](https://arxiv.org/abs/2009.06546).
 
-Each run saves the catalog and settings in `config.json`, the common user draws in `user_schedule.npy`, the realized rewards, oracle, and feedback counts in `per_round.json`, the regret curves in `cumulative_regret.json`, aggregate diagnostics in `summary.json`, and a plot. See the [Milestone 2 handoff](log/2026-12-09-milestone-2-track-baseline.md) for actual results and verification evidence.
+## Saved track pilot
+
+Seed 453 selected 100 tracks and drew 100 user sessions each round for 100 rounds at `q = 1.0`. The fitted intercept was −3.376894, and the mean pair probability in the sampled catalog was 0.099208. The three policies shared the same user schedule and catalog. [Calibration](results/kgrec/track-calibration.json) · [Experiment settings](results/kgrec/track-baseline/config.json)
+
+| Policy | Final cumulative regret | Realized clicks |
+| --- | ---: | ---: |
+| Linear TS (Pessimistic) | 625.891 | 8,373 |
+| Segment TS (Pessimistic) | 1,024.891 | 7,974 |
+| Random | 1,817.891 | 7,181 |
+
+The 12 regression tests cover calibration, catalog-limited oracle rewards, carousel updates, and upstream policy corrections. The two same-seed smoke runs matched for the user schedule, diagnostics, regret curves, and plot. The pilot and verifier checked regret against round-level oracle and reward totals. The synthetic environment shares Linear TS's logistic form, which may favor that learner with enough feedback. The ordering is specific to this single-seed simulation. [Plot](results/kgrec/track-baseline/cumulative_regret.png) · [Aggregate results](results/kgrec/track-baseline/summary.json) · [Per-round diagnostics](results/kgrec/track-baseline/per_round.json)

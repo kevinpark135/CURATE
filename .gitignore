@@ -15,8 +15,17 @@ __pycache__/
 /vendor/
 /example/
 
+# Local planning and coursework files
+/AGENTS.md
+/prompt_md/
+/log/
+/EECS453_Proposal.pdf
+/Project_Guideline.pdf
+
 # Generated data and local experiment runs
-/results/kgrec/prepared/*
-!/results/kgrec/prepared/config.json
+/results/deezer-small/
+/results/kgrec/prepared/
+/results/kgrec/track-baseline-smoke/
+/results/kgrec/track-baseline-smoke-repeat/
 /results/local/
 /results/**/*-rerun/
