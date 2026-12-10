@@ -28,6 +28,10 @@ def eligible_counts(rewards, l_init):
     return np.where(rewards.any(axis=1), rewards.argmax(axis=1) + 1, l_init)
 
 
+def eligible_mask(rewards, l_init):
+    return np.arange(rewards.shape[1]) < eligible_counts(rewards, l_init)[:, None]
+
+
 def shuffle_initial_slots(recommendations, l_init):
     for row in recommendations:
         np.random.shuffle(row[:l_init])
@@ -40,12 +44,13 @@ class TrackSegmentTS(TSSegmentPolicy):
         ranked = super().recommend_to_users_batch(batch_users, n_recos, l_init=0)
         return shuffle_initial_slots(ranked, l_init)
 
-    def update_policy(self, user_ids, recos, rewards, l_init=3):
-        counts = eligible_counts(rewards, l_init) if self.cascade_model else np.full(len(user_ids), recos.shape[1])
-        for user, arms, labels, count in zip(user_ids, recos, rewards, counts):
+    def update_policy(self, user_ids, recos, rewards, l_init=3, *, observed=None):
+        if observed is None:
+            observed = eligible_mask(rewards, l_init) if self.cascade_model else np.ones_like(rewards, dtype=bool)
+        for user, arms, labels, keep in zip(user_ids, recos, rewards, observed):
             segment = self.user_segment[user]
-            self.playlist_display[segment, arms[:count]] += 1
-            self.playlist_success[segment, arms[:count]] += labels[:count]
+            self.playlist_display[segment, arms[keep]] += 1
+            self.playlist_success[segment, arms[keep]] += labels[keep]
 
 
 class TrackLinearTS(LinearTSPolicy):
@@ -53,12 +58,13 @@ class TrackLinearTS(LinearTSPolicy):
         ranked = super().recommend_to_users_batch(batch_users, n_recos, l_init=0)
         return shuffle_initial_slots(ranked, l_init)
 
-    def update_policy(self, user_ids, recos, rewards, l_init=3):
-        counts = eligible_counts(rewards, l_init) if self.cascade_model else np.full(len(user_ids), recos.shape[1])
-        # Preserve upstream per-arm batch fits. Convert only the eligible labels.
+    def update_policy(self, user_ids, recos, rewards, l_init=3, *, observed=None):
+        if observed is None:
+            observed = eligible_mask(rewards, l_init) if self.cascade_model else np.ones_like(rewards, dtype=bool)
+        # Preserve upstream per-arm batch fits and the original row/slot order.
         by_arm = {}
-        for user, arms, labels, count in zip(user_ids, recos, rewards, counts):
-            for arm, label in zip(arms[:count], labels[:count]):
+        for user, arms, labels, keep in zip(user_ids, recos, rewards, observed):
+            for arm, label in zip(arms[keep], labels[keep]):
                 contexts, signed_labels = by_arm.setdefault(arm, ([], []))
                 contexts.append(self.user_features[user])
                 signed_labels.append(2 * int(label) - 1)

@@ -1,0 +1,4602 @@
+[
+  {
+    "round": 1,
+    "oracle_expected_reward": 90.17910601460332,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.17910601460332,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 400,
+        "unexposed_slots": 729,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 362,
+        "recommendations_sha256": "edf28e0a328e11c8943eb8597d8847f9ac54e2384b830cd6dff596a07f809c24"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.17910601460332,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 372,
+        "unexposed_slots": 761,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 332,
+        "recommendations_sha256": "cdb00176f51bb1ea49ff9dbc3ade1468fa796b6307f704ad70867a3f740e9c47"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.17910601460332,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 756,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 345,
+        "recommendations_sha256": "78c21ce6e00be4d1164ae1a225fd09c74eac45476fad42557cc894dee2fd702f"
+      }
+    },
+    "random_carousel_expected_reward": 71.2915463344994
+  },
+  {
+    "round": 2,
+    "oracle_expected_reward": 90.00128169638076,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.001281696380758,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 702,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 386,
+        "recommendations_sha256": "cb318cb2115e90526a91212f7d70c1834ad03bc14f94f1cd1824787c6e635d38"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 24.001281696380758,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 758,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 335,
+        "recommendations_sha256": "785ade41a189935447a81c51865d92d2afe1391df452403324a5dc408001acdb"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 17.001281696380758,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 423,
+        "unexposed_slots": 704,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 385,
+        "recommendations_sha256": "785b7b0b34a9e9d129434d24669fbec731c5e7d561c793d702a0989ff6deb5ea"
+      }
+    },
+    "random_carousel_expected_reward": 71.39088592062478
+  },
+  {
+    "round": 3,
+    "oracle_expected_reward": 89.82669259134937,
+    "policies": {
+      "random": {
+        "realized_reward": 61,
+        "regret_increment": 28.82669259134937,
+        "eligible_positive_labels": 61,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 740,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 361,
+        "recommendations_sha256": "10851fc1f626556bc9a1014f2db898f1afdb3420e4fafc39343c8f712dc58048"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 20.82669259134937,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 774,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 26,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "3a8a759a796be1e4314c6c2d3e48952aeca2866ba13ec9c983e2c74c93bf06bc"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 63,
+        "regret_increment": 26.82669259134937,
+        "eligible_positive_labels": 63,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 754,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 351,
+        "recommendations_sha256": "90bd18423dc15db4b833880267a25765bde075ef87a496619ffe80efee28a20a"
+      }
+    },
+    "random_carousel_expected_reward": 71.44236617109102
+  },
+  {
+    "round": 4,
+    "oracle_expected_reward": 90.06603960711352,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.066039607113524,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 422,
+        "unexposed_slots": 699,
+        "imputed_labels": 0,
+        "observed_positive_labels": 12,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 374,
+        "recommendations_sha256": "2668c760ecbab596a04bfadc06cbd822f5884101c418d781ce1877bf844371c3"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.066039607113524,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 704,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 382,
+        "recommendations_sha256": "419476d79433b72c1add50694c691a5c01132680bc66e9f681aec000a6a6152a"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.066039607113524,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 743,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 77,
+        "missing_zero_labels": 337,
+        "recommendations_sha256": "6e07d2e9f9f8899b4888b47233041fcf6665076d6373902a8b2973b1b98d85b5"
+      }
+    },
+    "random_carousel_expected_reward": 71.89773522454945
+  },
+  {
+    "round": 5,
+    "oracle_expected_reward": 89.92919090818471,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.929190908184708,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 782,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 310,
+        "recommendations_sha256": "8531565a4d8572f138c960388b547d7c68da6d4be2041cff29c3dbf8ca1ed78c"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.929190908184708,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 750,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 351,
+        "recommendations_sha256": "7c05aea4d948edaa99755fee50e17e40cbce38e0194fb39386899e6302611808"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.929190908184708,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 786,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 305,
+        "recommendations_sha256": "15e89748459a8849f73dd94aedbb0d10f15be11bfb4906ecff3377cf81a4e764"
+      }
+    },
+    "random_carousel_expected_reward": 71.18378016970078
+  },
+  {
+    "round": 6,
+    "oracle_expected_reward": 89.93280677430548,
+    "policies": {
+      "random": {
+        "realized_reward": 77,
+        "regret_increment": 12.932806774305476,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 432,
+        "unexposed_slots": 691,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 389,
+        "recommendations_sha256": "18bc0d276d20302978a5f3258b9385c151edea527f96239a2b21b9221bfdf103"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 19.932806774305476,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 401,
+        "unexposed_slots": 729,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 365,
+        "recommendations_sha256": "de94230cdf1410e39513a08c6fd61da36bb99d41df2e54261753d9e89077fb55"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.932806774305476,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 425,
+        "unexposed_slots": 709,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 387,
+        "recommendations_sha256": "0560d3fb499c2089284571f25151ff1eeb778f94794e77f2757f1e8c62b66e9b"
+      }
+    },
+    "random_carousel_expected_reward": 71.76439975185824
+  },
+  {
+    "round": 7,
+    "oracle_expected_reward": 90.05343333341744,
+    "policies": {
+      "random": {
+        "realized_reward": 64,
+        "regret_increment": 26.053433333417445,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 361,
+        "unexposed_slots": 775,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 55,
+        "missing_zero_labels": 321,
+        "recommendations_sha256": "2da5d3b8b4587d9056f96d5f5c4f55793661bbc2502ff4b9c40a3f1a6a424e11"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.053433333417445,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 410,
+        "unexposed_slots": 712,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 373,
+        "recommendations_sha256": "f9903ae0a264cfc0942c4d3baad763a1a2f8c7232fc411899a893f0676895cfa"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.053433333417445,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 388,
+        "unexposed_slots": 732,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 72,
+        "missing_zero_labels": 352,
+        "recommendations_sha256": "2789ab5d5ca24354f1c3f4b05f020ad80bfe8f2da6694550d9efc706e3ccf698"
+      }
+    },
+    "random_carousel_expected_reward": 71.12189590119736
+  },
+  {
+    "round": 8,
+    "oracle_expected_reward": 89.95524513574489,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.95524513574489,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 372,
+        "unexposed_slots": 756,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 325,
+        "recommendations_sha256": "610170f5b030ea7a47350d38a07ff3fb3d45193cce32a097c0a5576079e31643"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 20.95524513574489,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 413,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 377,
+        "recommendations_sha256": "2dcf7149300352023123bb3cd605e51b658bba32110025bedda88d4e5a57789f"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 24.95524513574489,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 432,
+        "unexposed_slots": 703,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 387,
+        "recommendations_sha256": "ff21965c8025c571b5c32d69e2bf7183c4e4e6b079d0a3779022a62fb34808bc"
+      }
+    },
+    "random_carousel_expected_reward": 72.4020512694557
+  },
+  {
+    "round": 9,
+    "oracle_expected_reward": 90.10580398627985,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 14.105803986279852,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 406,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 12,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 368,
+        "recommendations_sha256": "5905853b64fc87d256bff76376b2b8e645ad8c49b46c2759d4500f6ca2ef5f56"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.105803986279852,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 408,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 1,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 369,
+        "recommendations_sha256": "1af00d9b267820ecff091905d9bffa9e090fb7e6d03973c092601f3c0d5d6f42"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 9.105803986279852,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 456,
+        "unexposed_slots": 663,
+        "imputed_labels": 0,
+        "observed_positive_labels": 12,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 408,
+        "recommendations_sha256": "64a192b979237d422a4733ab448c86cd8df284936510306ae3859ebba9e98b81"
+      }
+    },
+    "random_carousel_expected_reward": 72.02463742212903
+  },
+  {
+    "round": 10,
+    "oracle_expected_reward": 90.11351726147791,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 15.11351726147791,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 756,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 341,
+        "recommendations_sha256": "d9af03677907903bb7b83ab41fd50825a6fe2cdb80d41c6afd9b74fd4a6ed763"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 21.11351726147791,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 417,
+        "unexposed_slots": 714,
+        "imputed_labels": 0,
+        "observed_positive_labels": 12,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 380,
+        "recommendations_sha256": "dc44dfc4ef870ea4019085b8693c13bb996be4e3595a66a181a78c16bc9a1921"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.11351726147791,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 423,
+        "unexposed_slots": 700,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 382,
+        "recommendations_sha256": "90b6d3c2ac0888ba1e10a52d0b75cb269f61c9f4dff932b5373197f8c1009150"
+      }
+    },
+    "random_carousel_expected_reward": 71.58354665053908
+  },
+  {
+    "round": 11,
+    "oracle_expected_reward": 90.2490309349173,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.2490309349173,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 412,
+        "unexposed_slots": 709,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 374,
+        "recommendations_sha256": "192e6657b4479dc149ce5e22ee015c56b3f589cc042e43eb2ec287e4aac378e7"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 21.2490309349173,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 370,
+        "unexposed_slots": 761,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 332,
+        "recommendations_sha256": "e9f9f1c19425f525e30ae0053fc45438d089951477324cd17d9b64d9a3519314"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 24.2490309349173,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 790,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 312,
+        "recommendations_sha256": "7f4f77c65e6c3cee7da97b11e77896b5f979aef7b4a280802308da691564a3cf"
+      }
+    },
+    "random_carousel_expected_reward": 71.8269877910595
+  },
+  {
+    "round": 12,
+    "oracle_expected_reward": 90.15707348599571,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.15707348599571,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 337,
+        "unexposed_slots": 795,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 302,
+        "recommendations_sha256": "c7d18e2b317b3ab956672307de24fb4f9858b3f9c9c72e1d02993fbc0f559310"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.15707348599571,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 413,
+        "unexposed_slots": 720,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 374,
+        "recommendations_sha256": "7d631df01ade16ca3c5b56f5999ca83b3ec1be7873873e4d67f42cce6213ac0c"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.15707348599571,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 338,
+        "unexposed_slots": 783,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 298,
+        "recommendations_sha256": "e97bfd8b8df2043078bb3d4fecd1f77d249ddefc834ff7c78266a022990774c0"
+      }
+    },
+    "random_carousel_expected_reward": 70.85054963828966
+  },
+  {
+    "round": 13,
+    "oracle_expected_reward": 90.16256414902378,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.16256414902378,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 396,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 359,
+        "recommendations_sha256": "4da0925627a5e37fe1118b59849fc06b635660cf65eb81509253daf062fe9e95"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 19.16256414902378,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 415,
+        "unexposed_slots": 714,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 46,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 369,
+        "recommendations_sha256": "7c89422c9e65df1512b906050b659f7bf4e522172c0d72d899850d8e26679b0c"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.16256414902378,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 327,
+        "unexposed_slots": 798,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 293,
+        "recommendations_sha256": "021dde0f318a5aa8019bbcf515dd4794bc6580437ed7ae914d11c3b8126df83a"
+      }
+    },
+    "random_carousel_expected_reward": 72.69064437584002
+  },
+  {
+    "round": 14,
+    "oracle_expected_reward": 89.97048986814782,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.970489868147823,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 696,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 31,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 398,
+        "recommendations_sha256": "c6ed7f4fd7ec15510e3cd38f652cac8d86a571bda6495e72fd26a8c4783ca78a"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.970489868147823,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 405,
+        "unexposed_slots": 724,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 364,
+        "recommendations_sha256": "7c356ff6d38ea512ae074107067ef8056c5a4e12791ec731236bf47b899f5416"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.970489868147823,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 341,
+        "unexposed_slots": 783,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 302,
+        "recommendations_sha256": "c8633454793fe080094abb0bdd3b1a91c1f55cad32ef466f0324cf608de730d4"
+      }
+    },
+    "random_carousel_expected_reward": 71.90547194850444
+  },
+  {
+    "round": 15,
+    "oracle_expected_reward": 90.23989454027121,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 16.23989454027121,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 403,
+        "unexposed_slots": 723,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 358,
+        "recommendations_sha256": "f65b7d4a74bc1a40f5208b67730d76a320f6a761bda1e8bc7c8e465a20fd4cb2"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 14.239894540271209,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 389,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 27,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 362,
+        "recommendations_sha256": "69360a3c3e913536942d5703f27b6bbfc352e329efdc2e484896f9a475aea305"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.239894540271209,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 398,
+        "unexposed_slots": 724,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 365,
+        "recommendations_sha256": "95a0cb138bd53dacf9cbf329bd5219f5bfea89b5c94d3ed9199e4b116893309d"
+      }
+    },
+    "random_carousel_expected_reward": 71.72435860810059
+  },
+  {
+    "round": 16,
+    "oracle_expected_reward": 90.09520337507325,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.095203375073254,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 402,
+        "unexposed_slots": 725,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 359,
+        "recommendations_sha256": "c010bdae69116657f9beca0e5c4cbb96cae6e96208eaca0d62bd653cdec35273"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.095203375073254,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 443,
+        "unexposed_slots": 682,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 60,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 383,
+        "recommendations_sha256": "4928bd38fc751ab75e62495f9dfa8f58636942b0599cc41e07fa9f2619dc6404"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.095203375073254,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 766,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 322,
+        "recommendations_sha256": "a95ba94a1081e7f1d4c9dc34d8bd00e3a24f755d7894f7e3201b9e01fcd61bdc"
+      }
+    },
+    "random_carousel_expected_reward": 71.08585831901104
+  },
+  {
+    "round": 17,
+    "oracle_expected_reward": 89.64715088490513,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.64715088490513,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 335,
+        "unexposed_slots": 793,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 29,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 306,
+        "recommendations_sha256": "5836828c2145b54557d410d467a4b9c159e15855909149cedbbab5196ea0bb49"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.64715088490513,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 75,
+        "missing_zero_labels": 338,
+        "recommendations_sha256": "64c1f81db53fc74f96f4ed87a256b1ecbd7c66e94f0374e00a88b9dd95ca05a3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.64715088490513,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 332,
+        "unexposed_slots": 795,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 298,
+        "recommendations_sha256": "8d508f7ac1c8ad487942389b342e8473532407b247187e92894d6086522673d2"
+      }
+    },
+    "random_carousel_expected_reward": 70.51529977550813
+  },
+  {
+    "round": 18,
+    "oracle_expected_reward": 89.96218211706068,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.962182117060678,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 437,
+        "unexposed_slots": 688,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 399,
+        "recommendations_sha256": "d061f1fea3f22de0b028a384d24286f6cecac1a6176cadbec813f53f082a56c0"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.962182117060678,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 361,
+        "unexposed_slots": 767,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 27,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 334,
+        "recommendations_sha256": "15ad9d63fc4fb8a78c7d471d3d334ce886826b1bbd8cf9d794996c9d2dfa5750"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.962182117060678,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 754,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 330,
+        "recommendations_sha256": "ae96ea0cfbf94a6db4b159adbf4e342e60e37c46a9e83da0106e72694b8c9bb9"
+      }
+    },
+    "random_carousel_expected_reward": 72.30400501869059
+  },
+  {
+    "round": 19,
+    "oracle_expected_reward": 90.39659842770499,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.396598427704987,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 392,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 352,
+        "recommendations_sha256": "4e94d75251172558e79e2b42e8af8d8b20d18f3bb7f5a96bd15d750edba0139d"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 22.396598427704987,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 745,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "07f38ee7376f9607a631a46e4e42f1b90081a1282e63789bf6e974e4eed00c27"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.396598427704987,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 325,
+        "unexposed_slots": 798,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 293,
+        "recommendations_sha256": "72c04ec4dafb2267a9c3dd19deccc018c37c07d4dc6e84a31a101eadc35eaabc"
+      }
+    },
+    "random_carousel_expected_reward": 70.87842887019659
+  },
+  {
+    "round": 20,
+    "oracle_expected_reward": 89.93926901149997,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.939269011499974,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 435,
+        "unexposed_slots": 694,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 401,
+        "recommendations_sha256": "7e3543a83c360d99c3e9d630b65b037726f0fc114d4a5fbe45e234747f5c7011"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.939269011499974,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 437,
+        "unexposed_slots": 688,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 389,
+        "recommendations_sha256": "88be3ab7699e5cc56adbde9ed1198f4b2e7788b8e0fe63f3298ea6a5a001d88d"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.939269011499974,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 372,
+        "unexposed_slots": 753,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 333,
+        "recommendations_sha256": "ba510719ba676f1a0de063395959b10abd0a13dc58d7dcfc72514b13c61505ad"
+      }
+    },
+    "random_carousel_expected_reward": 71.49336034275831
+  },
+  {
+    "round": 21,
+    "oracle_expected_reward": 89.98199421009994,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 11.981994210099941,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 370,
+        "unexposed_slots": 752,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 338,
+        "recommendations_sha256": "ffaf3d07f4bb908a60e6ccc99ae404ab6d9130687b4a56dff8449ffb71bb1e93"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.981994210099941,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 755,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "4527c4c084c6aec3184afde86f8f3aedeff459e18d0e4ae3a7c95f4219d3a71e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.981994210099941,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 367,
+        "unexposed_slots": 752,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 75,
+        "missing_zero_labels": 326,
+        "recommendations_sha256": "5d8e8f4bc49899ceceb5e8ab0ebca0e20ba0cdb962290da221cc7dadc1289f27"
+      }
+    },
+    "random_carousel_expected_reward": 71.34155620974936
+  },
+  {
+    "round": 22,
+    "oracle_expected_reward": 90.19560419225803,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.19560419225803,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 409,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 377,
+        "recommendations_sha256": "689e81447b700d65a41fade1893bc06779758a14ca341efdc6bb7c2b23f3fecc"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.195604192258031,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 752,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 326,
+        "recommendations_sha256": "308a5ef5713a2474e824672cc33d0dc2e2e1f02960f39391c713c4e70de760c3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.19560419225803,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 745,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "a64c885782db81fc59baf722fee1bce10a7dbbff52865245caf18e093aa54230"
+      }
+    },
+    "random_carousel_expected_reward": 71.49833864515747
+  },
+  {
+    "round": 23,
+    "oracle_expected_reward": 90.27689969825515,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.27689969825515,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 729,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 359,
+        "recommendations_sha256": "d320fd6c9ab873617ef36534168ccea311227035ad06f534e90e57f281c2e1cd"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 21.27689969825515,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 358,
+        "unexposed_slots": 773,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 313,
+        "recommendations_sha256": "95718624fe3d94cefec79893471fb425716c3272ab3f935463b538ea33ab9df9"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.27689969825515,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 381,
+        "unexposed_slots": 747,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 337,
+        "recommendations_sha256": "1ce019055f0a4ab36ad7a5d1bfbd3d4f4dc6ed308124b7b0aa40e4d9950aebe5"
+      }
+    },
+    "random_carousel_expected_reward": 71.66871389421736
+  },
+  {
+    "round": 24,
+    "oracle_expected_reward": 89.87113695653082,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.87113695653082,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 744,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 345,
+        "recommendations_sha256": "7febae0b338860787e0529f5a59d376c1389304671e1feaf088d449ba5cd7c8f"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.87113695653082,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 751,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 337,
+        "recommendations_sha256": "bbb4a7399f487633607db39642f859e51e7f272c5e37b92f76c06370da74accd"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.87113695653082,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 734,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 351,
+        "recommendations_sha256": "1f7cb826576e0d186ab62ab05704a9eb9d0fc6dce2c72e610867a82fb5f976b5"
+      }
+    },
+    "random_carousel_expected_reward": 70.45718792028195
+  },
+  {
+    "round": 25,
+    "oracle_expected_reward": 89.96190998378336,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.961909983783357,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 768,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 326,
+        "recommendations_sha256": "f8be5e81b0a30d685e8fd003229523761783b4652151b070ccf18c0000411c8a"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.961909983783357,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 420,
+        "unexposed_slots": 712,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 388,
+        "recommendations_sha256": "d308e007c062cf77edeb3a5ef0a7c723297f99ce23f54207f68345a5a82590f3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.961909983783357,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 464,
+        "unexposed_slots": 661,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 423,
+        "recommendations_sha256": "e294b16aa80c14470c52734e4b65e0e99bf15e50c9eb42cf2b47ce95e965ca10"
+      }
+    },
+    "random_carousel_expected_reward": 71.39947205454575
+  },
+  {
+    "round": 26,
+    "oracle_expected_reward": 90.30630250435917,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.306302504359167,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 770,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 324,
+        "recommendations_sha256": "63ee25275fb7cf3eea64fa5aafd4fdf304779ce1ed73b7a79a4c32eab953209b"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.306302504359167,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 390,
+        "unexposed_slots": 736,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 353,
+        "recommendations_sha256": "aff56d03f7cef9486a5732f11d931ed0213e4bfe1c886dae61c4a8494acecaf7"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.306302504359167,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 341,
+        "unexposed_slots": 789,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 297,
+        "recommendations_sha256": "b712f0790074da6226e599e8b7780199840b04d9a920a05006bf0b87f4b91ef6"
+      }
+    },
+    "random_carousel_expected_reward": 71.14992565351493
+  },
+  {
+    "round": 27,
+    "oracle_expected_reward": 89.97092133928078,
+    "policies": {
+      "random": {
+        "realized_reward": 64,
+        "regret_increment": 25.97092133928078,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 751,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "2e9f96d48f5b378ff2ab132ce997c71e552b762805402e0f3c79efd321c096b4"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 22.97092133928078,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 386,
+        "unexposed_slots": 747,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 353,
+        "recommendations_sha256": "654a861941b8b522e3b754b23efc4525c781bffb79800836245399fa4e0d22f1"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.970921339280778,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 396,
+        "unexposed_slots": 730,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 364,
+        "recommendations_sha256": "b18c9126a5abf1c0bb85040e3642841ccf25e20211cd31fe4c8dbb6e42879377"
+      }
+    },
+    "random_carousel_expected_reward": 71.06846826096945
+  },
+  {
+    "round": 28,
+    "oracle_expected_reward": 89.78946925194992,
+    "policies": {
+      "random": {
+        "realized_reward": 60,
+        "regret_increment": 29.789469251949924,
+        "eligible_positive_labels": 60,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 796,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 303,
+        "recommendations_sha256": "73bc6b83e01abfd1d04e3a7e4a24e18dfb20081b080c0ff6354725f0946e1e5c"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.789469251949924,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 758,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 49,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 315,
+        "recommendations_sha256": "f200cffd2814ea137f1fab6769fc8960e10eec3f172276f7a41f9e9ea28b5beb"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.789469251949924,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 378,
+        "unexposed_slots": 749,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 343,
+        "recommendations_sha256": "9571225fd80b3c115bcf4105bfc48b459e0b0bf6f08fa9ccdbdbb3f8ece269d0"
+      }
+    },
+    "random_carousel_expected_reward": 70.8431284158198
+  },
+  {
+    "round": 29,
+    "oracle_expected_reward": 89.91406511552867,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.914065115528672,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 757,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 339,
+        "recommendations_sha256": "acc1eba4226b3a44b782abf71afbfb08ec5f13ec28d161fadf9b7ebd2ba0d9f0"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.914065115528672,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 365,
+        "unexposed_slots": 761,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 72,
+        "missing_zero_labels": 324,
+        "recommendations_sha256": "ea44c1115ee1f8e448e86da12cdbdbcb81dfdfca32eb85f9c4d26514a06eeb2f"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.914065115528672,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 764,
+        "imputed_labels": 0,
+        "observed_positive_labels": 12,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 322,
+        "recommendations_sha256": "46298a6649b64b4aaf77c386fe3470741293bd96bfe526348c8ecacb24d800f0"
+      }
+    },
+    "random_carousel_expected_reward": 71.19349982410863
+  },
+  {
+    "round": 30,
+    "oracle_expected_reward": 89.95935987342286,
+    "policies": {
+      "random": {
+        "realized_reward": 64,
+        "regret_increment": 25.959359873422855,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 403,
+        "unexposed_slots": 733,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 358,
+        "recommendations_sha256": "b6a6c2b67878d4ec33d8f9783cf50f488377a6485b007434b837f321ec5ac9d3"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.959359873422855,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 744,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 340,
+        "recommendations_sha256": "e0ee1088ad3b14de1d7688d3a13edec899ce1c377a11e9512a76b4d8643cdb19"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.959359873422855,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 386,
+        "unexposed_slots": 736,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 356,
+        "recommendations_sha256": "921a72eb3509ca8b2dec79a3d587d7910e147c2073c1b36cc7a2dc74579d40d9"
+      }
+    },
+    "random_carousel_expected_reward": 70.79233208766034
+  },
+  {
+    "round": 31,
+    "oracle_expected_reward": 90.18078970556438,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 20.18078970556438,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 813,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 26,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 291,
+        "recommendations_sha256": "ffa6cd8131f8213954c157ae3600cb2aaa801d2cb22cd5a80e6bd98a7eb8b800"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.18078970556438,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 290,
+        "unexposed_slots": 836,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 29,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 261,
+        "recommendations_sha256": "173fecb6c39ce0553ce3c7f802bd6901e62b021a77b693ea2417ab6e94535f62"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.18078970556438,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 390,
+        "unexposed_slots": 738,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "164ca699a3c1e4576db4779f67c26eaabae40ea4c314ec58dd5e47b074328436"
+      }
+    },
+    "random_carousel_expected_reward": 72.04053753143086
+  },
+  {
+    "round": 32,
+    "oracle_expected_reward": 89.61254416563108,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.61254416563108,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 758,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 337,
+        "recommendations_sha256": "c6a82484c1f408f3a836a24079f1306303497b7ab427d1238c3d52abe9576b04"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.61254416563108,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 768,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 51,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 313,
+        "recommendations_sha256": "4e3a0ceaf71578df9abae7c1b49c5e981d23db2de264887515b719a8f01752fc"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.612544165631078,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 402,
+        "unexposed_slots": 722,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 358,
+        "recommendations_sha256": "98a0dec8ee0eccd571b2cbee035dce06b3c922ff9bfb66a69d85389e10435320"
+      }
+    },
+    "random_carousel_expected_reward": 71.23698747679855
+  },
+  {
+    "round": 33,
+    "oracle_expected_reward": 90.34535170306275,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.345351703062747,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 746,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 340,
+        "recommendations_sha256": "4516c8c867b873d914d885cbb14bad22ac4dcb3b3d999bb07d13dde87d4612c4"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.345351703062747,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 757,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 335,
+        "recommendations_sha256": "7e3c623de41ad4fc14e56e439ae295c5145b1ef71992fa5e1b13daec874d89dd"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.345351703062747,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 303,
+        "unexposed_slots": 820,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 265,
+        "recommendations_sha256": "93cd43cbe58c98c8892f20552d82f5aa1ecc5d1df4acc61d47a85e4016038d65"
+      }
+    },
+    "random_carousel_expected_reward": 72.28683780951728
+  },
+  {
+    "round": 34,
+    "oracle_expected_reward": 89.96812138186507,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.968121381865075,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 741,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 72,
+        "missing_zero_labels": 343,
+        "recommendations_sha256": "45a342ba2905f9ac7430a75269081262ba7437360164f0765a3958c860217944"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.968121381865075,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 739,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 347,
+        "recommendations_sha256": "805479ff113af121138a484e87669abe49e1cebab205a17c12f37ad9d54a611f"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.968121381865075,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 778,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 321,
+        "recommendations_sha256": "22a738a106b089f190af326c1bcfc140fa7e9c1f0ac90e7bdfbb4e00354c6a39"
+      }
+    },
+    "random_carousel_expected_reward": 71.33560714087135
+  },
+  {
+    "round": 35,
+    "oracle_expected_reward": 89.7425688473883,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 20.7425688473883,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 388,
+        "unexposed_slots": 743,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 349,
+        "recommendations_sha256": "e5c7bc60e40ec506f921097e31c843402031dd2150b908b3c9338b79dc2979cd"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.7425688473883,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 422,
+        "unexposed_slots": 707,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 53,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 369,
+        "recommendations_sha256": "9c5beb120bab0a989cda67ae5db8850e16dea4539d47eb086b6110d958f1dbe6"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.7425688473883,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 741,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 346,
+        "recommendations_sha256": "1186c56cd8fab7fec1aac569f56a10e17d5086af344b3940968f6af4da983073"
+      }
+    },
+    "random_carousel_expected_reward": 71.4136077603463
+  },
+  {
+    "round": 36,
+    "oracle_expected_reward": 89.81605215644332,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 21.81605215644332,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 757,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 336,
+        "recommendations_sha256": "d4c4f8a23d4133b3c733d1a8043c487c695a85dc73abf6e7a5bb13db60542476"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 19.81605215644332,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 370,
+        "unexposed_slots": 760,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 325,
+        "recommendations_sha256": "854ae0c87e5ab11c7c038e66e83a05acea3bc6413d89b01c947ab3d49bd6850d"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.81605215644332,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 333,
+        "unexposed_slots": 801,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 290,
+        "recommendations_sha256": "e63e324d0db48a4b598a37b1f73b5dc3389be87b711c8c99e3307470027c1d7d"
+      }
+    },
+    "random_carousel_expected_reward": 71.35136013424844
+  },
+  {
+    "round": 37,
+    "oracle_expected_reward": 90.19565735320266,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 16.195657353202662,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 741,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 340,
+        "recommendations_sha256": "d0a8e80cc408b6381724d2a97dc8bb8085929fc57dfe4f4717dbdfb346b24dc6"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.195657353202662,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 356,
+        "unexposed_slots": 769,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 321,
+        "recommendations_sha256": "fa7d90e39e9828b5bfc7e5dff8056fd542ac754d06f7f7acd50ab0bbb7cceadd"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 17.195657353202662,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 389,
+        "unexposed_slots": 738,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 347,
+        "recommendations_sha256": "d60716a513592e023ea12242770ab5a48328f2f1b3f69dbf5e9d2b31bf2a24aa"
+      }
+    },
+    "random_carousel_expected_reward": 71.42629598216821
+  },
+  {
+    "round": 38,
+    "oracle_expected_reward": 89.73271288905016,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.732712889050163,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 397,
+        "unexposed_slots": 727,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 353,
+        "recommendations_sha256": "6e345c2412537eb10fe2892ca99a1f28d991600597794807f3427afdb03af8d3"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 10.732712889050163,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 746,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 27,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "9ae20602a0bdea11c44bcaa5c541be9abdfe9ac55d2cf28b9d6aabd1c4d232d3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.732712889050163,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 424,
+        "unexposed_slots": 701,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 381,
+        "recommendations_sha256": "1edd9639043d2a86156805a7f0d7f766930eaf7a2e286c6091938418e2d601bd"
+      }
+    },
+    "random_carousel_expected_reward": 71.99955913469965
+  },
+  {
+    "round": 39,
+    "oracle_expected_reward": 89.61073332633033,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.610733326330333,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 352,
+        "recommendations_sha256": "ceedc9921035b6065122ba3ede9f1ba213472342b570d7bb2b016bba0c8417c1"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.610733326330333,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 388,
+        "unexposed_slots": 738,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 29,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 359,
+        "recommendations_sha256": "e4e95c46cb247669ec7bfd1a21d02a797d343da12d3d7f9b8c079a085574e9a3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.610733326330333,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 821,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 281,
+        "recommendations_sha256": "5197b722ac4171b213e4e596788fbe2a7c034cb812f7d2bd23b474c38ebe0d70"
+      }
+    },
+    "random_carousel_expected_reward": 70.93846183521767
+  },
+  {
+    "round": 40,
+    "oracle_expected_reward": 89.86027335717037,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 23.86027335717037,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 393,
+        "unexposed_slots": 741,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 359,
+        "recommendations_sha256": "89b2353da31cd40937a6971d11e37d6f55819d7add431fa05dbc67ba0d539b88"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.86027335717037,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 380,
+        "unexposed_slots": 747,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "46a6d79e8d61866180fb85093c8d2b235c6f5cbc4188248703504417ab65d911"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.86027335717037,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 769,
+        "imputed_labels": 0,
+        "observed_positive_labels": 13,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 320,
+        "recommendations_sha256": "e9f56f4b3d43554d29e1ec65f12d8093952de08ba1e192c491731bb5b4d2265e"
+      }
+    },
+    "random_carousel_expected_reward": 71.43733118542944
+  },
+  {
+    "round": 41,
+    "oracle_expected_reward": 90.11259571667576,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 12.112595716675756,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 386,
+        "unexposed_slots": 736,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 345,
+        "recommendations_sha256": "ef150eba7a71f6bac5f0b973e145e94b64c76114bfeb369aa0678f09b06036fc"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 25.112595716675756,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 771,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 326,
+        "recommendations_sha256": "f6680b52961ccb0ca3425ec7e4694100a4aa78c681d16283564dbc1fe4e7fb66"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.112595716675756,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 342,
+        "unexposed_slots": 780,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 303,
+        "recommendations_sha256": "a6bec63f8a128d6f042ea0bfa5f0e85e6a7c0b91ff9a89080b7e60be4969be22"
+      }
+    },
+    "random_carousel_expected_reward": 71.32206699701867
+  },
+  {
+    "round": 42,
+    "oracle_expected_reward": 89.81548401221491,
+    "policies": {
+      "random": {
+        "realized_reward": 65,
+        "regret_increment": 24.81548401221491,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 380,
+        "unexposed_slots": 755,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 333,
+        "recommendations_sha256": "39de5732b49e647eb3b2f809d7a3deaab2ea1a993bb2ac5f2aac672940530df0"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.81548401221491,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 750,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "c9de3d16620b4ccb170af0803549585e6ede5068b4e1658e0a7cf233421988b4"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.81548401221491,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 332,
+        "unexposed_slots": 794,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 291,
+        "recommendations_sha256": "5f18f2fec14bc852d88a5c7f31066ad358fc1791ed38bd7f2aea5b3e4c8a907d"
+      }
+    },
+    "random_carousel_expected_reward": 71.1852423989066
+  },
+  {
+    "round": 43,
+    "oracle_expected_reward": 89.63785444138998,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.637854441389976,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 417,
+        "unexposed_slots": 710,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 50,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 367,
+        "recommendations_sha256": "98fb4bd41680f18db8fbd61fa7a572d7cb422d4087a9fbd5c92a6ee4a9e49366"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.637854441389976,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 744,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 31,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 353,
+        "recommendations_sha256": "e1ef171cd96c5f9ac8dcdbbd3c6642a716c9955366f80106931cd1647b85642e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.637854441389976,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 744,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 51,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 325,
+        "recommendations_sha256": "24912c191ee402d0afab05f56882bbc2e7d9ad2f31ee16c65374d918c1d49942"
+      }
+    },
+    "random_carousel_expected_reward": 70.52173267148216
+  },
+  {
+    "round": 44,
+    "oracle_expected_reward": 90.29435428681717,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.294354286817168,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 400,
+        "unexposed_slots": 729,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 361,
+        "recommendations_sha256": "4b45be787fb3303fd8db7e227f87bac64e49bf55d76558df5fe55e62a642ef06"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.294354286817168,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 435,
+        "unexposed_slots": 691,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 56,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 379,
+        "recommendations_sha256": "5453ca876557d52562e23db1a2bf7c2e5adb1da7d76121b476a4a48ab803e788"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.294354286817168,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 388,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 50,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 338,
+        "recommendations_sha256": "2c7624dbf969696127eeef8d44e77a1aa7f66c9bba9cbdf6054919a73b63de18"
+      }
+    },
+    "random_carousel_expected_reward": 71.95222264887653
+  },
+  {
+    "round": 45,
+    "oracle_expected_reward": 90.27498087208775,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 15.274980872087752,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 757,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 336,
+        "recommendations_sha256": "9940b262c5a2747082415c826d5a38538c1813ba380242f48a710d6c8f7f0f77"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.274980872087752,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 396,
+        "unexposed_slots": 732,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 359,
+        "recommendations_sha256": "9b08c9ab80fbaa9244a1b62c65cbca356604224d96d34a3d1e49a0795758d6e9"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 19.274980872087752,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 424,
+        "unexposed_slots": 705,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 388,
+        "recommendations_sha256": "2ae9df19754e6273ccdaf63f849bd017a16b3cba40a591904c54c0069f8dd479"
+      }
+    },
+    "random_carousel_expected_reward": 71.80276604118485
+  },
+  {
+    "round": 46,
+    "oracle_expected_reward": 90.01449666873796,
+    "policies": {
+      "random": {
+        "realized_reward": 67,
+        "regret_increment": 23.014496668737962,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 776,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 327,
+        "recommendations_sha256": "be205cbe5e4460ad045ad05c6dcac279d05fcd7898f0c617b7b2b48597493e4c"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 24.014496668737962,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 363,
+        "unexposed_slots": 771,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 324,
+        "recommendations_sha256": "2443bdebc1d31a118f511fa741af310bdbe5701a4d58fe946866840dcb757515"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.014496668737962,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 407,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 370,
+        "recommendations_sha256": "82c34659536ec1958171a69e7f03adff73f838c426b5f3411d2cc515d1440d93"
+      }
+    },
+    "random_carousel_expected_reward": 71.31002591990489
+  },
+  {
+    "round": 47,
+    "oracle_expected_reward": 90.08618793355913,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.08618793355913,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 321,
+        "unexposed_slots": 807,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 289,
+        "recommendations_sha256": "22497a21c69ca879caf897ab0b4ff38e7c330e4d89e19a62e6d1ec8dea04615e"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.086187933559131,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 412,
+        "unexposed_slots": 711,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 382,
+        "recommendations_sha256": "4c389b76b8d161c74436b1a4d8012e3c65f047e5099e87e4cffe8118a646fee3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 25.08618793355913,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 423,
+        "unexposed_slots": 712,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 378,
+        "recommendations_sha256": "d5825dbbdef36b1e8d27a109dfdc7af36ccc714e09bab7563694c75a4bf0f7ac"
+      }
+    },
+    "random_carousel_expected_reward": 72.10480537463728
+  },
+  {
+    "round": 48,
+    "oracle_expected_reward": 90.13546623214499,
+    "policies": {
+      "random": {
+        "realized_reward": 77,
+        "regret_increment": 13.135466232144992,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 409,
+        "unexposed_slots": 714,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 379,
+        "recommendations_sha256": "c30f3ce904e4aea7dbd81a3bbff63a920c19a6fce8febaeeda471d44daf844a7"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.135466232144992,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 406,
+        "unexposed_slots": 719,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 373,
+        "recommendations_sha256": "e1e2aa89b196e1836d8714e1a43831f18433dcf80209821b62ac55cf70cb9a53"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 61,
+        "regret_increment": 29.135466232144992,
+        "eligible_positive_labels": 61,
+        "eligible_zero_labels": 405,
+        "unexposed_slots": 734,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 50,
+        "missing_zero_labels": 357,
+        "recommendations_sha256": "dcf317e7fc982cedf834560f6a800a1d636bb9ade0a6c37404786ea66eb69dfb"
+      }
+    },
+    "random_carousel_expected_reward": 71.99708321419133
+  },
+  {
+    "round": 49,
+    "oracle_expected_reward": 89.89895349675636,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 15.898953496756363,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 732,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 360,
+        "recommendations_sha256": "2b8674efd4f3af2da2bfc2730db71d515a2330890cd5f40b36a98042faace378"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.898953496756363,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 445,
+        "unexposed_slots": 684,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 54,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 391,
+        "recommendations_sha256": "439596b0e0d2d25c6f20d889d459c20057c6a044028d0a9eeb8149c42c979013"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.898953496756363,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 401,
+        "unexposed_slots": 733,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 367,
+        "recommendations_sha256": "91c1a8096115bb1e8e2f9938edadd84de278250e2c1e4d3151f606e9b0a2c5da"
+      }
+    },
+    "random_carousel_expected_reward": 70.91192968436616
+  },
+  {
+    "round": 50,
+    "oracle_expected_reward": 90.26647639908043,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.266476399080432,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 405,
+        "unexposed_slots": 716,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 365,
+        "recommendations_sha256": "0494704179bd2f1a5bae1cc335993e25ad8f5d1b4fe9f8e573c8515109b023e7"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 14.266476399080432,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 407,
+        "unexposed_slots": 717,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 369,
+        "recommendations_sha256": "499be684f9f9dd93ea0d3173e6d9fd6a786f9c03760ad894fe67b68db3bf7541"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.26647639908043,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 762,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 335,
+        "recommendations_sha256": "0cc72c18dc1e4403ac9be3e5cccb56a384c01bfd225e0405f64b95f2119ac9b9"
+      }
+    },
+    "random_carousel_expected_reward": 71.97285743618512
+  },
+  {
+    "round": 51,
+    "oracle_expected_reward": 90.12457158242329,
+    "policies": {
+      "random": {
+        "realized_reward": 67,
+        "regret_increment": 23.124571582423286,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 430,
+        "unexposed_slots": 703,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 53,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 377,
+        "recommendations_sha256": "f823d53131c9922de66ff374b1d14d247ec82bcc11bee12b1941531bd721c9af"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.124571582423286,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 455,
+        "unexposed_slots": 675,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 412,
+        "recommendations_sha256": "77aff31fd94513188535566706708e40a7c38713332343b55382cab924988116"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 25.124571582423286,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 374,
+        "unexposed_slots": 761,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 334,
+        "recommendations_sha256": "2b967c283c1ed2ce8d2a1f2bf06acea7093e69f02e7cae64a80fb5b8e59109b5"
+      }
+    },
+    "random_carousel_expected_reward": 72.32801870483158
+  },
+  {
+    "round": 52,
+    "oracle_expected_reward": 89.97935944785198,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.979359447851976,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 438,
+        "unexposed_slots": 692,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 405,
+        "recommendations_sha256": "440867d5041c8e3cc73c97589b6c0155049ee1f017921d31c9a61a03655f8eb8"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.979359447851976,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 771,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 323,
+        "recommendations_sha256": "8c613a4a1dac1bb63ecf804b9caef31911d865ba7772a5fe4ce80419570682d3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.979359447851976,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 772,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 50,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 307,
+        "recommendations_sha256": "49fa4f2e626f3b7f751b42b94af0cb66f669a4051401a33bdbbfe6b8af5d0b50"
+      }
+    },
+    "random_carousel_expected_reward": 71.41393388678627
+  },
+  {
+    "round": 53,
+    "oracle_expected_reward": 89.52754944221707,
+    "policies": {
+      "random": {
+        "realized_reward": 65,
+        "regret_increment": 24.527549442217065,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 362,
+        "unexposed_slots": 773,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 324,
+        "recommendations_sha256": "60a5ca609b0a1255977ca508bbb55bd8b487d73697f02bd8dabb94a7b9d35458"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.527549442217065,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 741,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 342,
+        "recommendations_sha256": "ede4ce6c328899d9d8563db10340d75fbf27b4e049aadcd7e662020f3660acdf"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.527549442217065,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 409,
+        "unexposed_slots": 715,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 362,
+        "recommendations_sha256": "9f35e974123e47856b3d5f735104be24e714092775b5428ae94b9dfca3e09ce5"
+      }
+    },
+    "random_carousel_expected_reward": 70.82207669733849
+  },
+  {
+    "round": 54,
+    "oracle_expected_reward": 90.10206812442858,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 14.102068124428584,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 397,
+        "unexposed_slots": 727,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 357,
+        "recommendations_sha256": "a459598977504caa1b1095dee761acd11cd5f9f4a2a8709cb94c593ca2fbe01a"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.102068124428584,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 381,
+        "unexposed_slots": 749,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 344,
+        "recommendations_sha256": "0ff1a037822388071cc5a311f788309821fefe535e8c5fefaf683594ffd28fde"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.102068124428584,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 732,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 355,
+        "recommendations_sha256": "96fa6cd249defab7bccac5d9f934448ae78f6dff4cf7503f1ccfaec69f6eea50"
+      }
+    },
+    "random_carousel_expected_reward": 71.8828744579151
+  },
+  {
+    "round": 55,
+    "oracle_expected_reward": 89.98102173761691,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.981021737616913,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 773,
+        "imputed_labels": 0,
+        "observed_positive_labels": 12,
+        "observed_zero_labels": 26,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "2bf0e5a745ac4fb73f78fdb23edc967afe5203399a1970f783fc2b4ff4015d0e"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.981021737616913,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 408,
+        "unexposed_slots": 720,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 50,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 358,
+        "recommendations_sha256": "f4d75766f3f42f2c83fafda80f1dba306088dd3e2df551f9db766d82085fc3f3"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.981021737616913,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 307,
+        "unexposed_slots": 825,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 271,
+        "recommendations_sha256": "460a3de0543f87fd60eb714d2817855820fe1f0178f8ee4436b88848b1f74918"
+      }
+    },
+    "random_carousel_expected_reward": 71.17192423252627
+  },
+  {
+    "round": 56,
+    "oracle_expected_reward": 89.8058841382774,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.805884138277406,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 395,
+        "unexposed_slots": 730,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 361,
+        "recommendations_sha256": "9ccef032f6b4c07912441f1d9d65049a58d543724609c016f8ce7dd3193d3f3f"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.805884138277406,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 411,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 46,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 365,
+        "recommendations_sha256": "4ab76b41a0f98504ecd24015a075c6e0279a240c8b45f3e86fd32b39bee230fa"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.805884138277406,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 362,
+        "unexposed_slots": 762,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 334,
+        "recommendations_sha256": "7a616b3c7f55b94572d4dc0c01033804409d174c41a2f23fafdf0d9919480f48"
+      }
+    },
+    "random_carousel_expected_reward": 71.59759963724078
+  },
+  {
+    "round": 57,
+    "oracle_expected_reward": 90.24634095597095,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 24.24634095597095,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 435,
+        "unexposed_slots": 699,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 395,
+        "recommendations_sha256": "52d414a14d6a82689ec7373af7bbebb2d013b014c51f4715cffb1eb9460605d9"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.24634095597095,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 362,
+        "unexposed_slots": 766,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 318,
+        "recommendations_sha256": "83fa415852305c0f16754524e2066a7f5460654ee99de47d3354b273921ac312"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.24634095597095,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 293,
+        "unexposed_slots": 833,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 265,
+        "recommendations_sha256": "4207c7d7fc41911c4de728872e1f9b510e906772aa8e04893076111986850ef9"
+      }
+    },
+    "random_carousel_expected_reward": 71.30569778307834
+  },
+  {
+    "round": 58,
+    "oracle_expected_reward": 89.72571819459748,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 23.725718194597476,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 747,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "84e57f522f4242636cdb9987b616e745060a7542ae719a66d7928728e1bc916a"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 17.725718194597476,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 734,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 350,
+        "recommendations_sha256": "18792310fac5f825f1a440d8100bed618b5e0f9e83d1d6abb5c02facc8880367"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 19.725718194597476,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 323,
+        "unexposed_slots": 807,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 31,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 292,
+        "recommendations_sha256": "b0cf0ffbc7dd90c1b1a1031d544fa5853746308e1c8aef455f3ddcddf964b4b2"
+      }
+    },
+    "random_carousel_expected_reward": 71.1081225471138
+  },
+  {
+    "round": 59,
+    "oracle_expected_reward": 90.07238165847588,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.072381658475877,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 414,
+        "unexposed_slots": 718,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 386,
+        "recommendations_sha256": "f1d2401cd4a0c1b18236546ba3d4c687d3a45b6feef35fe5e31195ed2f0bb18b"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.072381658475877,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 397,
+        "unexposed_slots": 728,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 361,
+        "recommendations_sha256": "75d2c6dc52e110f35b95b52db17129471c8525c09c29094f0de9c18b33f76b0f"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.072381658475877,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 333,
+        "unexposed_slots": 790,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 305,
+        "recommendations_sha256": "e7868c1a5442200ad70f792225a0f0c99152ffe4a1b72363f2ab61975701f715"
+      }
+    },
+    "random_carousel_expected_reward": 71.64719775555236
+  },
+  {
+    "round": 60,
+    "oracle_expected_reward": 90.02504628457952,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.025046284579517,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 408,
+        "unexposed_slots": 713,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 374,
+        "recommendations_sha256": "627f5c9e954bca7fc71e49a9d0e4c7083707ffce36f7418e9a26dd79701bc460"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 17.025046284579517,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 418,
+        "unexposed_slots": 709,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 370,
+        "recommendations_sha256": "a4bf50e7491644e9d101230fba6ca4b9e89dfd893c69b16daae351eec1f29d5b"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.025046284579517,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 302,
+        "unexposed_slots": 819,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 270,
+        "recommendations_sha256": "7352421b8291d72205b5decdebc0b85faba02744b3493bc15406232e96a49435"
+      }
+    },
+    "random_carousel_expected_reward": 71.00391452340244
+  },
+  {
+    "round": 61,
+    "oracle_expected_reward": 90.19202193974625,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.192021939746255,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 334,
+        "unexposed_slots": 795,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 295,
+        "recommendations_sha256": "ea28bc03d1f6e91d134d817bf717f98426fe80ab0ce5ceb2beacb4773febb420"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 25.192021939746255,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 766,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "b02ab72f89bd4ac22347440100539899ad6a8c11cca09dcb3ffdc2610c23d8cf"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.192021939746255,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 360,
+        "unexposed_slots": 770,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 321,
+        "recommendations_sha256": "5a9e8c8b5ab987250dae692433ae97f1cf48fd0f35b4a328d739a205a464d701"
+      }
+    },
+    "random_carousel_expected_reward": 71.88725203083818
+  },
+  {
+    "round": 62,
+    "oracle_expected_reward": 90.29819635153193,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.298196351531928,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 446,
+        "unexposed_slots": 681,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 404,
+        "recommendations_sha256": "8751924f238029df2c7ce0ddf9381c62a626ea658cefa39088d36b819252e7b4"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 14.298196351531928,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 374,
+        "unexposed_slots": 750,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 338,
+        "recommendations_sha256": "18e7ce966b0062026c02788d238f3e570e78476e1cd29446b8bc452c7cef5304"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 17.298196351531928,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 296,
+        "unexposed_slots": 831,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 259,
+        "recommendations_sha256": "c5695ba495269f39efa58a89cea0e9155043c5910d22ccc162528bdd0fe739eb"
+      }
+    },
+    "random_carousel_expected_reward": 71.9274481827369
+  },
+  {
+    "round": 63,
+    "oracle_expected_reward": 89.95296265668532,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.952962656685315,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 380,
+        "unexposed_slots": 750,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 350,
+        "recommendations_sha256": "ea1458d1231926625ed09efc5d84cf1034d1ea66a2bc1f2ab3745aade3d83984"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.952962656685315,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 314,
+        "unexposed_slots": 813,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 281,
+        "recommendations_sha256": "a591cb3b4205d0e0dee505d068c8053890958c6d32c7b18042f59f3bfba13bb1"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.952962656685315,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 431,
+        "unexposed_slots": 691,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 388,
+        "recommendations_sha256": "f43ff0602737b5b0bc89fa1be63cf9a3c8600c55c68b21bba549847f9a648289"
+      }
+    },
+    "random_carousel_expected_reward": 71.57714694321206
+  },
+  {
+    "round": 64,
+    "oracle_expected_reward": 90.11354416622635,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.113544166226347,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 785,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 302,
+        "recommendations_sha256": "c543163ad3c0774bd041fb0ae3cb1c0c58eb86c154807b79a50d7a8544e6b85e"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.113544166226347,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 333,
+        "unexposed_slots": 790,
+        "imputed_labels": 0,
+        "observed_positive_labels": 13,
+        "observed_zero_labels": 23,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 310,
+        "recommendations_sha256": "076d5d9d09a0bb5af66012c13b2f16f8c74a14c739d33496fd925590ffb8ed92"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.113544166226347,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 751,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 336,
+        "recommendations_sha256": "d6e60188249fc3cf94700ca9aff0b1a889541f191e3884ad0477149f17fba857"
+      }
+    },
+    "random_carousel_expected_reward": 70.71445927033834
+  },
+  {
+    "round": 65,
+    "oracle_expected_reward": 89.84577020607729,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.84577020607729,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 413,
+        "unexposed_slots": 711,
+        "imputed_labels": 0,
+        "observed_positive_labels": 13,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 373,
+        "recommendations_sha256": "d242c60892a00bc6a1e1648c4febf89d868c0a43b14bc2a873eeff083a4164ee"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.84577020607729,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 431,
+        "unexposed_slots": 689,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 387,
+        "recommendations_sha256": "325a09c9fc959b0900e61a67087aef28b569d9b82ce7d9e987a8153dea1d6bb4"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 60,
+        "regret_increment": 29.84577020607729,
+        "eligible_positive_labels": 60,
+        "eligible_zero_labels": 358,
+        "unexposed_slots": 782,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 51,
+        "missing_zero_labels": 322,
+        "recommendations_sha256": "5905489d3ba09ac062fc779135d3a73d5b005ad1028289955b0a664e8e6ade32"
+      }
+    },
+    "random_carousel_expected_reward": 70.77315512088305
+  },
+  {
+    "round": 66,
+    "oracle_expected_reward": 90.06928754117767,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.069287541177673,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 753,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 336,
+        "recommendations_sha256": "0b75fb09c8f8d7e124014af1717cd353976c1579ad1f3c612593c5c39a12bdf7"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.069287541177673,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 345,
+        "unexposed_slots": 783,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 303,
+        "recommendations_sha256": "a389df6ed4f1510db4e5d62a45c8ecd890172a8f6174ae1c93723d460ec0fdb0"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.069287541177673,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 422,
+        "unexposed_slots": 711,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 390,
+        "recommendations_sha256": "5f4a009a4e9b9586da37947f5d9467e24916d7af00b277e12a3c7bf53b868ddc"
+      }
+    },
+    "random_carousel_expected_reward": 71.2683626046356
+  },
+  {
+    "round": 67,
+    "oracle_expected_reward": 90.40992979437412,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 16.409929794374122,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 379,
+        "unexposed_slots": 747,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 341,
+        "recommendations_sha256": "920b05cc434e340b227ab51387a1a7864a0cb8537142d085956116cfb6441456"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 17.409929794374122,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 743,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 349,
+        "recommendations_sha256": "b0c62b63d9d09a887485bd2a10da527337bc713e745cdeb305d728886aa97b00"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 17.409929794374122,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 411,
+        "unexposed_slots": 716,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 372,
+        "recommendations_sha256": "539a9761498830db5b9c2841efeda364cb44396178857b71e1d1e185b9857fea"
+      }
+    },
+    "random_carousel_expected_reward": 72.0900759162988
+  },
+  {
+    "round": 68,
+    "oracle_expected_reward": 89.92243395795126,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.922433957951256,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 390,
+        "unexposed_slots": 739,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 49,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 341,
+        "recommendations_sha256": "b4ca81cbdf91c0343231bf5e7fbbe9beb1a97f150a1be7254bd456aec972275b"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 20.922433957951256,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 323,
+        "unexposed_slots": 808,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 27,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 296,
+        "recommendations_sha256": "1938e36b523096dc2febbdb497472c34e3e9055dff6139cdd848fef91da7a70c"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 24.922433957951256,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 352,
+        "unexposed_slots": 783,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 316,
+        "recommendations_sha256": "cad32103e600743f432c9c476e07c0ca720b4effd1e945a821ee4d88b5c70919"
+      }
+    },
+    "random_carousel_expected_reward": 71.88442502442118
+  },
+  {
+    "round": 69,
+    "oracle_expected_reward": 89.90206726383794,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.902067263837935,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 391,
+        "unexposed_slots": 737,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 355,
+        "recommendations_sha256": "6cf244ed59f1927a3c5d93e4147f399b13c1ee5ba8921428207dc98bea4052e8"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.902067263837935,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 340,
+        "unexposed_slots": 792,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 310,
+        "recommendations_sha256": "7dc97b202f3c5c64ac5522b4795170f2e423bdf040d76a35de1f9c4db6f4c7f6"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 65,
+        "regret_increment": 24.902067263837935,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 336,
+        "unexposed_slots": 799,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 302,
+        "recommendations_sha256": "99d707746d4efc6d5f44cc22a4a1c2138f7764367d338d15840d716b86a5e680"
+      }
+    },
+    "random_carousel_expected_reward": 71.75213337656827
+  },
+  {
+    "round": 70,
+    "oracle_expected_reward": 89.91434927825082,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.914349278250825,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 401,
+        "unexposed_slots": 723,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 50,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 351,
+        "recommendations_sha256": "412303ec341671267b818dd356f5a270a551d4045b658cc14f39f2e22996c49c"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.914349278250825,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 742,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 349,
+        "recommendations_sha256": "c207bd5c44423834aae8794b7563b4550efa65c5193bc35041cd4feea3c023c0"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 19.914349278250825,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 379,
+        "unexposed_slots": 751,
+        "imputed_labels": 0,
+        "observed_positive_labels": 13,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 344,
+        "recommendations_sha256": "70e48cdc73eb72cfee0475da59b584dd57bcec69d68b04a1a48b54c9686e2de7"
+      }
+    },
+    "random_carousel_expected_reward": 70.92992004436164
+  },
+  {
+    "round": 71,
+    "oracle_expected_reward": 89.9781264120149,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.978126412014902,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 417,
+        "unexposed_slots": 711,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 375,
+        "recommendations_sha256": "3e170337be10df5aabd0a4f01946eab4789feb52f4470b7d39e0b4a4aa1d6371"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.978126412014902,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 397,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 360,
+        "recommendations_sha256": "8757f93af7d437d752d62c75d15095ca20814c39687bd57416f7b988cb23c9e9"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.978126412014902,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 414,
+        "unexposed_slots": 711,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 72,
+        "missing_zero_labels": 386,
+        "recommendations_sha256": "7d16fc43adc6ce94e7b5d619ebf64aaed2b96aa7496ad012b74f1dc9ec9bca84"
+      }
+    },
+    "random_carousel_expected_reward": 71.70108043472838
+  },
+  {
+    "round": 72,
+    "oracle_expected_reward": 89.93929234153875,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 15.939292341538746,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 782,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 311,
+        "recommendations_sha256": "b47e9e1b9b92c728893b20f3d9a37fb2eff258dc5c0c431eaff2b1ed803e4c12"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.939292341538746,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 365,
+        "unexposed_slots": 757,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 332,
+        "recommendations_sha256": "49d6e51c3ce55724621aa5b05e1d5b25ab811bce1398cabfdded2ca7acb3bb9e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 61,
+        "regret_increment": 28.939292341538746,
+        "eligible_positive_labels": 61,
+        "eligible_zero_labels": 338,
+        "unexposed_slots": 801,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 305,
+        "recommendations_sha256": "0191925fe72e28cc49ee6100da5ae74e4fa855397dc17c44cdc39002eefde98c"
+      }
+    },
+    "random_carousel_expected_reward": 71.81053465027907
+  },
+  {
+    "round": 73,
+    "oracle_expected_reward": 90.08827427434089,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.08827427434089,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 751,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 340,
+        "recommendations_sha256": "c81db6cdc982b67b49be20c20ab1baa714e75cb74ad7c9e0f9ea5d2d8644599c"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.08827427434089,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 784,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 313,
+        "recommendations_sha256": "1b9e7bc1a6ceeb8ba3c5698d4ebc0676a45e1484a35086794c2a68dd8348cd48"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 21.08827427434089,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 395,
+        "unexposed_slots": 736,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 50,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 345,
+        "recommendations_sha256": "8664ceacb7a59d76de8e383b0c5c51d24e90df627079b6f1cec8ae008333260a"
+      }
+    },
+    "random_carousel_expected_reward": 71.81611641664944
+  },
+  {
+    "round": 74,
+    "oracle_expected_reward": 90.19968111318492,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.199681113184923,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 746,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 55,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 330,
+        "recommendations_sha256": "2f3fca1268e416633799b01fbb4418a8086cd906cea700e76bd0aa5d76e7b7fd"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.199681113184923,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 421,
+        "unexposed_slots": 704,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 385,
+        "recommendations_sha256": "f3cb1962839b578affdad3f216b2cebe08ff92f981ec4dea81bce8d5264e43ea"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 59,
+        "regret_increment": 31.199681113184923,
+        "eligible_positive_labels": 59,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 824,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 31,
+        "missing_positive_labels": 54,
+        "missing_zero_labels": 286,
+        "recommendations_sha256": "7c1f9fb210a9e20c7613a10980322731c48fa333611bf0b2ee7a61a09bf9e7ab"
+      }
+    },
+    "random_carousel_expected_reward": 72.2663865208591
+  },
+  {
+    "round": 75,
+    "oracle_expected_reward": 89.9134529475124,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.913452947512397,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 695,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 394,
+        "recommendations_sha256": "76d44a5d9f339bf30eb19a2a99c75f93bd51615bf1396688198fc5d0d25ea0cb"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.913452947512397,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 350,
+        "unexposed_slots": 779,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 311,
+        "recommendations_sha256": "278ba52f47f16d466ec899df8437d356a7bb1c77c8367ea349ef45be1ac69f78"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.913452947512397,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 410,
+        "unexposed_slots": 724,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 374,
+        "recommendations_sha256": "e128c16222ed493cdd31706197c80c9763004b5cccb1382b289f277b3b4d3c0a"
+      }
+    },
+    "random_carousel_expected_reward": 70.79702086686741
+  },
+  {
+    "round": 76,
+    "oracle_expected_reward": 90.21591575239191,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.215915752391908,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 407,
+        "unexposed_slots": 714,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 49,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 358,
+        "recommendations_sha256": "1dda15e1d3b5ff3456fac6c5587804b6e3c1b8c986e2aecdec67795852c5273a"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.215915752391908,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 754,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 332,
+        "recommendations_sha256": "97a3778c5b47870ba32a8a8bae3aebc09ce5e70c006d35e181018d1f6bf9bc5f"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 22.215915752391908,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 363,
+        "unexposed_slots": 769,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 327,
+        "recommendations_sha256": "ece9cf6b56b1dfc1720835e12198b2df80d4aab98dcd91d73d85f8760447ba88"
+      }
+    },
+    "random_carousel_expected_reward": 71.83608468326025
+  },
+  {
+    "round": 77,
+    "oracle_expected_reward": 90.18435896275804,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.18435896275804,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 391,
+        "unexposed_slots": 738,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 344,
+        "recommendations_sha256": "04979158eb62a41615ae5afba8efec82bf29ca1b8b6d0efc0b3696aeb00bceef"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.18435896275804,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 334,
+        "unexposed_slots": 791,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 298,
+        "recommendations_sha256": "f43d27d2afd0c84128d78a28ffe73d7691bde81ca31239f50abafbb72103b262"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.18435896275804,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 270,
+        "unexposed_slots": 860,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 19,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 251,
+        "recommendations_sha256": "9ee642e8e8d8d34c9f45ff4577f9a0346179377695dc842875d7a483be251cb5"
+      }
+    },
+    "random_carousel_expected_reward": 71.56335908954279
+  },
+  {
+    "round": 78,
+    "oracle_expected_reward": 89.76649575581123,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.766495755811235,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 773,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 314,
+        "recommendations_sha256": "454428ec4cae6eecd90281120922808e7206757dcdab06b77c9d70959e9c2c1c"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 62,
+        "regret_increment": 27.766495755811235,
+        "eligible_positive_labels": 62,
+        "eligible_zero_labels": 352,
+        "unexposed_slots": 786,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 20,
+        "missing_positive_labels": 58,
+        "missing_zero_labels": 332,
+        "recommendations_sha256": "9e925f260d82c28a67443bf8a24118a24e6c8391aa3a2ef8fd585e9e5df9a28e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.766495755811235,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 396,
+        "unexposed_slots": 731,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 357,
+        "recommendations_sha256": "cd3c3548e8be18c59792731e5b2d470f9fa2a7cc8c501d8804544227ea455e61"
+      }
+    },
+    "random_carousel_expected_reward": 71.5322922972141
+  },
+  {
+    "round": 79,
+    "oracle_expected_reward": 90.26798593380211,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 24.26798593380211,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 390,
+        "unexposed_slots": 744,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 353,
+        "recommendations_sha256": "bf7ac2de4f18cca8ff2bc9920c6b391f754114091ec76f8ff44f65b5aefa7cc3"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.267985933802109,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 386,
+        "unexposed_slots": 735,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 343,
+        "recommendations_sha256": "b870f7f76d9bf70d19ca6e6e672d89aeee47bc3379f3a337c3eda7b9e56b3184"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.267985933802109,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 777,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 72,
+        "missing_zero_labels": 312,
+        "recommendations_sha256": "5df139369201aa9d19758228f6b033d8c02cf4c99f9a6465661f0f1d4a26017e"
+      }
+    },
+    "random_carousel_expected_reward": 71.72624162399961
+  },
+  {
+    "round": 80,
+    "oracle_expected_reward": 90.05148663437292,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.05148663437292,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 402,
+        "unexposed_slots": 725,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 360,
+        "recommendations_sha256": "47e5339fea2af2d7dd907c3a1361b8b5ce24359ff131a85644990a12f7caef1f"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.051486634372921,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 775,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 29,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 317,
+        "recommendations_sha256": "ef44271680f8445a6d90a99d70b0870a6fe93df2ab52214106634c5c7c480405"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.05148663437292,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 776,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 321,
+        "recommendations_sha256": "04256ebe0210fcd5476269ca9d3be6e941867b5ed1ef16becc1145fd4f51f124"
+      }
+    },
+    "random_carousel_expected_reward": 71.92701906908282
+  },
+  {
+    "round": 81,
+    "oracle_expected_reward": 89.89918698730595,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.899186987305953,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 392,
+        "unexposed_slots": 738,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 350,
+        "recommendations_sha256": "3bdc4ce04f2df514446ae65066b25c778f8e48fae7fff7f0c6240aca90b94e39"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.899186987305953,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 744,
+        "imputed_labels": 0,
+        "observed_positive_labels": 2,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 78,
+        "missing_zero_labels": 342,
+        "recommendations_sha256": "800aab5a395e6bc59fdf48ba10e6880b53c3ce47c70b8d6253d5aa5b43aedfbc"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.899186987305953,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 750,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 341,
+        "recommendations_sha256": "206756a752e417c6114b065ab87ffb49a750e972105daf0f96e5af5cba449d30"
+      }
+    },
+    "random_carousel_expected_reward": 71.23722236417598
+  },
+  {
+    "round": 82,
+    "oracle_expected_reward": 89.87517285613369,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.875172856133688,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 421,
+        "unexposed_slots": 706,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 386,
+        "recommendations_sha256": "6c496f92a57307e885b25e9daf022f2f1451b9eb29462cac7abb512056737f6f"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.875172856133688,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 759,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 326,
+        "recommendations_sha256": "737f4c7c016b9ae91e41636c2e0ebbe60d38bfc4d43ec23b5c90eb3026b82296"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 22.875172856133688,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 452,
+        "unexposed_slots": 681,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 47,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 405,
+        "recommendations_sha256": "3db9dcf16402b461a1354c312332760a73f46781adc8e4ba62c3a829474af2fd"
+      }
+    },
+    "random_carousel_expected_reward": 70.23425215084572
+  },
+  {
+    "round": 83,
+    "oracle_expected_reward": 89.62974572147024,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 11.629745721470243,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 739,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "bbc61862f0eb4e81834fee3fc83a7902d680619e4dcef31fb6b954d41183c9ee"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.629745721470243,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 739,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 352,
+        "recommendations_sha256": "30fc16424f4ae1024b445c1a506f0c251ffea42c1ec0ec03cff2306d9cdc2edd"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.629745721470243,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 433,
+        "unexposed_slots": 692,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 45,
+        "missing_positive_labels": 71,
+        "missing_zero_labels": 388,
+        "recommendations_sha256": "bb2d10ff2c28a2de6f49a68cf3a70061c526e12f9c10a1a3851b3e56a262c893"
+      }
+    },
+    "random_carousel_expected_reward": 70.91581196305123
+  },
+  {
+    "round": 84,
+    "oracle_expected_reward": 89.90980739472187,
+    "policies": {
+      "random": {
+        "realized_reward": 67,
+        "regret_increment": 22.909807394721867,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 433,
+        "unexposed_slots": 700,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 385,
+        "recommendations_sha256": "cce0787c2841e83efca132db7be49a2cc97fe65e7c4c3317a4318151a93f5e97"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.909807394721867,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 381,
+        "unexposed_slots": 742,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 347,
+        "recommendations_sha256": "49034f64d87d811b99bd900f78f7510828e0ca20b607a499e46de60118aba409"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.909807394721867,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 374,
+        "unexposed_slots": 749,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 340,
+        "recommendations_sha256": "e5cfeefe93d769535ae5e0c072e56267df6faf84be729895a279e3e3b9b8b819"
+      }
+    },
+    "random_carousel_expected_reward": 71.1080460390904
+  },
+  {
+    "round": 85,
+    "oracle_expected_reward": 90.01164844712837,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.011648447128366,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 406,
+        "unexposed_slots": 726,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 368,
+        "recommendations_sha256": "c6415646bec5646abab19637fc15b5537f37efe712d11b793158fc4d1b479ebb"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.011648447128366,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 753,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 332,
+        "recommendations_sha256": "31ac647ece5dcaf933f817d660d5df6c6c9c3a7119263ecf0f0b9821d27955d9"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 24.011648447128366,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 291,
+        "unexposed_slots": 843,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 261,
+        "recommendations_sha256": "4eae09b316e5772658c4005147399f39e65ddec130380862fd486ce04b3e25d7"
+      }
+    },
+    "random_carousel_expected_reward": 71.29831366136233
+  },
+  {
+    "round": 86,
+    "oracle_expected_reward": 89.82398211165085,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 21.82398211165085,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 438,
+        "unexposed_slots": 694,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 396,
+        "recommendations_sha256": "5d7ee780deec1376c330c824476551cffc2cfcca16d2f41dbcc17b8fdd5afacf"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.82398211165085,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 454,
+        "unexposed_slots": 675,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 48,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 406,
+        "recommendations_sha256": "1e994734bfad6b41e4f48f9d1ec5fc7efe32d78b46f40bd57bc0163528c963b1"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 23.82398211165085,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 326,
+        "unexposed_slots": 808,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 57,
+        "missing_zero_labels": 292,
+        "recommendations_sha256": "f21ffe79d8fe08e3ea0217dd987f24d9303af315640e6c776f4045d630428762"
+      }
+    },
+    "random_carousel_expected_reward": 71.12359752676663
+  },
+  {
+    "round": 87,
+    "oracle_expected_reward": 89.82642225954224,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.82642225954224,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 415,
+        "unexposed_slots": 714,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 36,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 379,
+        "recommendations_sha256": "65acdefc0b060f97f90a3c163488c4454d8bf13583058a3ef50056bc54b211a9"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.826422259542241,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 362,
+        "unexposed_slots": 763,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 329,
+        "recommendations_sha256": "0038c3ad5ad2651128966027c513e512f489e8a3fd06799c850ee8a99de15e1f"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.82642225954224,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 417,
+        "unexposed_slots": 710,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 378,
+        "recommendations_sha256": "04218038bec558e0284b123d3fe810a7115a519f2c905d7bb7fa9303b927749f"
+      }
+    },
+    "random_carousel_expected_reward": 71.79804636369668
+  },
+  {
+    "round": 88,
+    "oracle_expected_reward": 89.21643153025224,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 20.216431530252237,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 400,
+        "unexposed_slots": 731,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 28,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 372,
+        "recommendations_sha256": "0dd8e5ee10857f5aa70b5b95d202596375830e34801ce435c79e8a39888a0238"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 64,
+        "regret_increment": 25.216431530252237,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 759,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 29,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 348,
+        "recommendations_sha256": "780308b1c07d5aee10ff9bf42dbcd510a025b133dc1ca4cba02a7cd68c86721c"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 60,
+        "regret_increment": 29.216431530252237,
+        "eligible_positive_labels": 60,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 776,
+        "imputed_labels": 0,
+        "observed_positive_labels": 13,
+        "observed_zero_labels": 33,
+        "missing_positive_labels": 47,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "19d54423a40f6cef23c522e4a6aa242ff888eacb459f0b12c338a0a221bc565b"
+      }
+    },
+    "random_carousel_expected_reward": 70.01909460671742
+  },
+  {
+    "round": 89,
+    "oracle_expected_reward": 90.4228235947407,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 24.422823594740706,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 740,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 59,
+        "missing_zero_labels": 362,
+        "recommendations_sha256": "3e2edaee2f5808952cc8b1e168db375deba0e5ea22508f3b7f99b4bc289ac965"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 9.422823594740706,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 405,
+        "unexposed_slots": 714,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 76,
+        "missing_zero_labels": 362,
+        "recommendations_sha256": "79610bfcb55bfdc9909f9a7aab394b355f7787f324b6916a0f9076d24555599e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.422823594740706,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 449,
+        "unexposed_slots": 672,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 405,
+        "recommendations_sha256": "8d2534ec34cf68ae3cca0128423ac29aaed6760b1d0c639b8999ad18b3f274dc"
+      }
+    },
+    "random_carousel_expected_reward": 72.72786473825607
+  },
+  {
+    "round": 90,
+    "oracle_expected_reward": 89.98945250479528,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.989452504795281,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 389,
+        "unexposed_slots": 736,
+        "imputed_labels": 0,
+        "observed_positive_labels": 5,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 355,
+        "recommendations_sha256": "bb94757b21f04dc66135590f9d14de7a1cb0ed18ec5a0dc939d40670aa25c3a5"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.989452504795281,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 740,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 40,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 344,
+        "recommendations_sha256": "fccc91f8f24fd0e6177cab2bcf368598d8e89e7f3c552735f7022a2cd0bbaf1e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 19.98945250479528,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 365,
+        "unexposed_slots": 765,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 61,
+        "missing_zero_labels": 327,
+        "recommendations_sha256": "5f8ebcf1b438eaef7ef03e16f5b7bc61dec2d8a89d73031736123467ad6145b7"
+      }
+    },
+    "random_carousel_expected_reward": 71.02676989370231
+  },
+  {
+    "round": 91,
+    "oracle_expected_reward": 90.11507832263021,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 12.115078322630211,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 450,
+        "unexposed_slots": 672,
+        "imputed_labels": 0,
+        "observed_positive_labels": 16,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 62,
+        "missing_zero_labels": 407,
+        "recommendations_sha256": "fa0814a9232edc4eac2e6ce7d46d36128ab11c4a24f1b6e19ef7fac4b0f41869"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 20.11507832263021,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 339,
+        "unexposed_slots": 791,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 304,
+        "recommendations_sha256": "c3cf45f2c73cd152630212741181c160a689d3f9aeb9247243ca7a7f1aa682ad"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 24.11507832263021,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 770,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 44,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 320,
+        "recommendations_sha256": "5754fcd7a3a28d641c0733d1a65d3f859a67f244ba3a3d6e7708449f5e54bd90"
+      }
+    },
+    "random_carousel_expected_reward": 70.8828151103292
+  },
+  {
+    "round": 92,
+    "oracle_expected_reward": 89.3582046176246,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.358204617624594,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 478,
+        "unexposed_slots": 647,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 49,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 429,
+        "recommendations_sha256": "59f3b8ea509caea00536bf2be88d6a2dc1ab7730a76fd2844baee21568ebae17"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 70,
+        "regret_increment": 19.358204617624594,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 764,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 64,
+        "missing_zero_labels": 329,
+        "recommendations_sha256": "10874113e6c6224c60b9783a7b75b136e07d951ddfd05436c4f87c86b6c02a3e"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 18.358204617624594,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 754,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 51,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 324,
+        "recommendations_sha256": "b1d281b1604cabfc60431cf7f0e3cea12ae6e2a0a0376e939c15d11a4ec35067"
+      }
+    },
+    "random_carousel_expected_reward": 72.00490455473921
+  },
+  {
+    "round": 93,
+    "oracle_expected_reward": 90.00202696181115,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.002026961811154,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 741,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 355,
+        "recommendations_sha256": "f116f18b4ff5dc8beeabbd0bcbfff683d31c2a67bcdad81cc012c046fa6517e4"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 21.002026961811154,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 765,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 35,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 331,
+        "recommendations_sha256": "8d75d8d3168413e7b1a38d3a71c8fa74fbecae930e16c002b3c445ec97d76bfc"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.002026961811154,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 333,
+        "unexposed_slots": 787,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 294,
+        "recommendations_sha256": "67bd4311f5ca68758f62c3e499752c5cebf4698151c11439d470205e9de95c84"
+      }
+    },
+    "random_carousel_expected_reward": 70.55157735182662
+  },
+  {
+    "round": 94,
+    "oracle_expected_reward": 90.22471335100636,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.224713351006358,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 413,
+        "unexposed_slots": 708,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 49,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 364,
+        "recommendations_sha256": "a784d0d2617dcad682219bc4ae0c7fc2132eb2cb2e0ffcc9dde576bcae01d156"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.224713351006358,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 774,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 314,
+        "recommendations_sha256": "bf96fe5185f47868a8b1cf66a317f3b208ff4d74e41e5d0136cf866f0083a00c"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 72,
+        "regret_increment": 18.224713351006358,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 379,
+        "unexposed_slots": 749,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 42,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 337,
+        "recommendations_sha256": "3ab86700caa221e841a9d16e79dc8137356478f54d0aff469519a92008943145"
+      }
+    },
+    "random_carousel_expected_reward": 70.56656620795744
+  },
+  {
+    "round": 95,
+    "oracle_expected_reward": 90.02835039028594,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 20.028350390285937,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 356,
+        "unexposed_slots": 774,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 63,
+        "missing_zero_labels": 326,
+        "recommendations_sha256": "62b962bcb3198b221120f595546779c45c604a8991f7c9632a5ff8dc6dd6a7e5"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.028350390285937,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 349,
+        "unexposed_slots": 772,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 317,
+        "recommendations_sha256": "5bd647f66b05d561d86ca691072ab52a63794a52a724290a3b790c3bde65f718"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 14.028350390285937,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 770,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 41,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 313,
+        "recommendations_sha256": "dea6d3ecedc296f00a536c8bcfb099b1680f6e7fee1b29a72e552fe77986f507"
+      }
+    },
+    "random_carousel_expected_reward": 71.0665272492219
+  },
+  {
+    "round": 96,
+    "oracle_expected_reward": 90.02233329649027,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 14.022333296490274,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 739,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 38,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 347,
+        "recommendations_sha256": "a177bb04b0a4a0a0dee09a810aceb66a5dee2b7a11610148ddd849f130890a1b"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.022333296490274,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 355,
+        "unexposed_slots": 771,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 323,
+        "recommendations_sha256": "02ec44f0e823bab8a9e32caff88acffdd560e883115687be3c0fceb53fc09f06"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.022333296490274,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 367,
+        "unexposed_slots": 756,
+        "imputed_labels": 0,
+        "observed_positive_labels": 7,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 330,
+        "recommendations_sha256": "08451e3dcfab82fa395e604a6ad77ee8f42a9dc772287c807bacd04e0fd216dc"
+      }
+    },
+    "random_carousel_expected_reward": 71.98490062380444
+  },
+  {
+    "round": 97,
+    "oracle_expected_reward": 89.69684368465416,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 10.696843684654155,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 411,
+        "unexposed_slots": 710,
+        "imputed_labels": 0,
+        "observed_positive_labels": 10,
+        "observed_zero_labels": 46,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 365,
+        "recommendations_sha256": "174c09f7b99d4cf6f8fc76e34ac37b6873397ba892f7a7ba458227d185e308e6"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.696843684654155,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 750,
+        "imputed_labels": 0,
+        "observed_positive_labels": 1,
+        "observed_zero_labels": 37,
+        "missing_positive_labels": 74,
+        "missing_zero_labels": 338,
+        "recommendations_sha256": "a8651572f374f1b2879a29d989616e03968bbd363a8e25322057fbbe8c5e96b8"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.696843684654155,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 355,
+        "unexposed_slots": 768,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 30,
+        "missing_positive_labels": 73,
+        "missing_zero_labels": 325,
+        "recommendations_sha256": "74fd9a18033052ddf34adfa950d76fd41a8a8bd053da724e541f42d53412ac65"
+      }
+    },
+    "random_carousel_expected_reward": 71.08111661758454
+  },
+  {
+    "round": 98,
+    "oracle_expected_reward": 90.0378909619559,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.037890961955895,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 733,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 43,
+        "missing_positive_labels": 60,
+        "missing_zero_labels": 356,
+        "recommendations_sha256": "0d34abbe4d66ad986a5463a4b51d6576149c0007f62051ca4b35ed259c098d32"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.037890961955895,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 358,
+        "unexposed_slots": 768,
+        "imputed_labels": 0,
+        "observed_positive_labels": 9,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 319,
+        "recommendations_sha256": "fab2894b3884fa8d7bcad23a5360a110345c10747960bca5976c3a19f791905a"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.037890961955895,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 268,
+        "unexposed_slots": 854,
+        "imputed_labels": 0,
+        "observed_positive_labels": 11,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 67,
+        "missing_zero_labels": 236,
+        "recommendations_sha256": "f6aec57e43b9008bf679defad5bd5acf56d4c6898153b2fedaef73d8d47283aa"
+      }
+    },
+    "random_carousel_expected_reward": 71.16083108301186
+  },
+  {
+    "round": 99,
+    "oracle_expected_reward": 89.67083310198639,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.67083310198639,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 426,
+        "unexposed_slots": 701,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 51,
+        "missing_positive_labels": 65,
+        "missing_zero_labels": 375,
+        "recommendations_sha256": "e9f88b5928328505adf90e95e4d72712c6ea7dc292ec286cbea3e6410f18579e"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.67083310198639,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 349,
+        "unexposed_slots": 777,
+        "imputed_labels": 0,
+        "observed_positive_labels": 4,
+        "observed_zero_labels": 32,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 317,
+        "recommendations_sha256": "2870e0261e98efd57e6e9b8664542123bb07b71213d9536f0e80ec6ea14d2d29"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.67083310198639,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 363,
+        "unexposed_slots": 763,
+        "imputed_labels": 0,
+        "observed_positive_labels": 8,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 66,
+        "missing_zero_labels": 329,
+        "recommendations_sha256": "b9e00124316ec72b1c7cb57f79e347276119e367fb71d879d4feabb5008ed60e"
+      }
+    },
+    "random_carousel_expected_reward": 70.53504494881568
+  },
+  {
+    "round": 100,
+    "oracle_expected_reward": 89.50262127260234,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.50262127260234,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 777,
+        "imputed_labels": 0,
+        "observed_positive_labels": 6,
+        "observed_zero_labels": 34,
+        "missing_positive_labels": 69,
+        "missing_zero_labels": 314,
+        "recommendations_sha256": "d5ed3db3809d514f7c1ce254ac6e43b72f507fe4c9dcbe5af6a3b7f39dd678db"
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.50262127260234,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 770,
+        "imputed_labels": 0,
+        "observed_positive_labels": 3,
+        "observed_zero_labels": 39,
+        "missing_positive_labels": 70,
+        "missing_zero_labels": 318,
+        "recommendations_sha256": "8ad3f80a2a802d4397545d06aaeb32df9d6d202adb7311f57a8a1a440cec7322"
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.50262127260234,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 330,
+        "unexposed_slots": 789,
+        "imputed_labels": 0,
+        "observed_positive_labels": 13,
+        "observed_zero_labels": 26,
+        "missing_positive_labels": 68,
+        "missing_zero_labels": 304,
+        "recommendations_sha256": "c3f3046d265cda2708996b4b6d4c22b4131a660c9bab13261a3428d1ecbb274c"
+      }
+    },
+    "random_carousel_expected_reward": 70.79891885598484
+  }
+]

@@ -1,4 +1,4 @@
-"""Run the three-policy KGRec track baseline with complete cascade feedback."""
+"""Run the three-policy KGRec track baseline at a chosen feedback rate."""
 
 import argparse
 from contextlib import contextmanager
@@ -14,12 +14,16 @@ import numpy as np
 from scipy.special import expit
 
 from experiments.deezer_baseline import COMMIT, POLICIES
-from experiments.track_policies import ContextualEnvironment, eligible_counts, make_policy, verify_upstream
+from experiments.track_policies import ContextualEnvironment, eligible_mask, make_policy, verify_upstream
 from kgrec.track_model import ALPHA, CALIBRATION, FEATURES, TARGET, load_features, track_coefficients
 
 
 SLOTS = 12
 VISIBLE = 3
+LABEL_COUNTS = (
+    "realized_reward", "eligible_positive_labels", "eligible_zero_labels", "unexposed_slots", "imputed_labels",
+    "observed_positive_labels", "observed_zero_labels", "missing_positive_labels", "missing_zero_labels",
+)
 
 
 @contextmanager
@@ -45,7 +49,16 @@ def regret(oracle_reward, realized_reward):
     return oracle_reward - realized_reward
 
 
-def simulate(environment, policies, schedule, outcome_seeds, policy_rng, catalog_size):
+def feedback_masks(rewards, feedback_rate, rng):
+    if not 0 <= feedback_rate <= 1:
+        raise ValueError("Feedback rate must be finite and in [0, 1]")
+    eligible = eligible_mask(rewards, VISIBLE)
+    # Draw for every slot so the stream does not depend on the eligibility prefix.
+    observed = eligible & (rng.random(rewards.shape) < feedback_rate)
+    return eligible, observed
+
+
+def simulate(environment, policies, schedule, outcome_seeds, policy_rng, catalog_size, feedback_rate, feedback_rng):
     outcome_rng = {name: np.random.RandomState(seed) for name, seed in outcome_seeds.items()}
     rounds = []
     for round_number, users in enumerate(schedule, 1):
@@ -61,18 +74,29 @@ def simulate(environment, policies, schedule, outcome_seeds, policy_rng, catalog
                 rewards = environment.simulate_batch_users_reward(users, recos)
             if not np.isin(rewards, [0, 1]).all() or (rewards.sum(axis=1) > 1).any():
                 raise ValueError("Each session may realize at most one click")
-            with legacy_rng(policy_rng[name]):
-                policy.update_policy(users, recos, rewards, VISIBLE)
+            eligible, observed = feedback_masks(rewards, feedback_rate, feedback_rng[name])
+            if name != "random":
+                # Pass only observed outcomes. -1 marks every hidden or unseen slot.
+                labels = np.where(observed, rewards, -1)
+                with legacy_rng(policy_rng[name]):
+                    policy.update_policy(users, recos, labels, VISIBLE, observed=observed)
 
             clicks = int(rewards.sum())
-            eligible = int(eligible_counts(rewards, VISIBLE).sum())
+            eligible_total = int(eligible.sum())
+            observed_positives = int(rewards[observed].sum())
+            observed_zeros = int(observed.sum()) - observed_positives
             row["policies"][name] = {
                 "realized_reward": clicks,
                 "regret_increment": regret(oracle, clicks),
                 "eligible_positive_labels": clicks,
-                "eligible_zero_labels": eligible - clicks,
-                "unexposed_slots": len(users) * SLOTS - eligible,
+                "eligible_zero_labels": eligible_total - clicks,
+                "unexposed_slots": rewards.size - eligible_total,
                 "imputed_labels": 0,
+                "observed_positive_labels": observed_positives,
+                "observed_zero_labels": observed_zeros,
+                "missing_positive_labels": clicks - observed_positives,
+                "missing_zero_labels": eligible_total - clicks - observed_zeros,
+                "recommendations_sha256": hashlib.sha256(recos.tobytes()).hexdigest(),
             }
             if name == "random":
                 row["random_carousel_expected_reward"] = float(environment.compute_theoretical_rewards(users, recos).sum())
@@ -95,7 +119,7 @@ def plot_regret(curves, config, path):
                 label=POLICIES[name])
     fig.suptitle("KGRec track recommendation baseline")
     ax.set_title(f"{config['catalog_size']} tracks · {config['users_per_round']} draws per round · "
-                 f"seed {config['seed']} · q = 1.0", loc="left", fontsize=9)
+                 f"seed {config['seed']} · q = {config['feedback_observation_probability']}", loc="left", fontsize=9)
     ax.set(xlabel="Round", ylabel="Cumulative regret")
     ax.legend(frameon=False)
     ax.grid(alpha=0.2)
@@ -121,6 +145,8 @@ def run_baseline(args):
 
     stream_names = ["catalog", "users"]
     stream_names += [f"{kind}/{name}" for kind in ("policy", "outcomes") for name in POLICIES]
+    # Append children to keep the eight Milestone 2 seeds in their original order.
+    stream_names += [f"feedback/{name}" for name in POLICIES]
     streams = np.random.SeedSequence(args.seed).spawn(len(stream_names))
     seeds = {name: int(stream.generate_state(1)[0]) for name, stream in zip(stream_names, streams)}
     catalog = np.random.default_rng(seeds["catalog"]).choice(eligible, args.catalog_size, replace=False)
@@ -141,7 +167,8 @@ def run_baseline(args):
         with legacy_rng(policy_rng[name]):
             policies[name] = make_policy(name, contexts, segments, len(catalog))
     rounds = simulate(environment, policies, schedule, {name: seeds[f"outcomes/{name}"] for name in POLICIES},
-                      policy_rng, len(catalog))
+                      policy_rng, len(catalog), args.feedback_rate,
+                      {name: np.random.default_rng(seeds[f"feedback/{name}"]) for name in POLICIES})
 
     curves = {}
     summary = {}
@@ -150,8 +177,14 @@ def run_baseline(args):
         curves[name] = np.cumsum(increments).tolist()
         np.testing.assert_allclose(curves[name][-1], increments.sum(), atol=1e-10)
         summary[name] = {"final_cumulative_regret": curves[name][-1]}
-        for field in ("realized_reward", "eligible_positive_labels", "eligible_zero_labels", "unexposed_slots", "imputed_labels"):
+        for field in LABEL_COUNTS:
             summary[name][field] = sum(row["policies"][name][field] for row in rounds)
+        stats = summary[name]
+        observed = [stats[f"observed_{label}_labels"] for label in ("positive", "zero")]
+        eligible = [stats[f"eligible_{label}_labels"] for label in ("positive", "zero")]
+        stats["achieved_observation_rate"] = sum(observed) / sum(eligible)
+        for label, count, total in zip(("positive", "zero"), observed, eligible):
+            stats[f"{label}_retention_rate"] = count / total if total else None
     sessions = schedule.size
     summary["environment"] = {
         "catalog_mean_pair_probability": float(probabilities.mean()),
@@ -181,7 +214,9 @@ def run_baseline(args):
         "user_schedule_sha256": hashlib.sha256(schedule_path.read_bytes()).hexdigest(),
         "carousel_slots": SLOTS,
         "initially_visible_slots": VISIBLE,
-        "feedback_observation_probability": 1.0,
+        "feedback_observation_probability": args.feedback_rate,
+        "feedback_observation": "independent session-slot uniform draws intersected with eligibility",
+        "feedback_eligibility": "through first success, or first three slots on no click",
         "policies": {"random": {}, "ts-seg-pessimistic": {"alpha_zero": 1, "beta_zero": 99, "cascade": True},
                      "ts-lin-pessimistic": {"bias": -5.0, "lambda": 1, "alpha": 1, "maxiter": 15, "cascade": True}},
         "runtime": {"python": platform.python_version(), "platform": platform.platform(),
@@ -206,10 +241,13 @@ if __name__ == "__main__":
     parser.add_argument("--users-per-round", type=int, default=100)
     parser.add_argument("--rounds", type=int, default=100)
     parser.add_argument("--seed", type=int, default=453)
+    parser.add_argument("--feedback-rate", type=float, default=1.0)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if args.users_per_round < 1 or args.rounds < 1 or args.seed < 0:
         parser.error("Require positive batch size and rounds, and a nonnegative seed")
+    if not 0 <= args.feedback_rate <= 1:
+        parser.error("--feedback-rate must be finite and in [0, 1]")
     if args.output.exists():
         parser.error(f"Run directory already exists at {args.output}")
     run_baseline(args)

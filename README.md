@@ -1,6 +1,6 @@
 # CURATE
 
-CURATE adapts Deezer's carousel recommender from playlists to KGRec-music tracks. It compares Random, pessimistic Segment Thompson Sampling, and pessimistic per-arm Linear Thompson Sampling. The saved experiments cover the Deezer playlist baseline and the KGRec track pilot with complete eligible feedback.
+CURATE adapts Deezer's carousel recommender from playlists to KGRec-music tracks. It compares Random, pessimistic Segment Thompson Sampling, and pessimistic per-arm Linear Thompson Sampling. The saved experiments include the Deezer playlist baseline and KGRec track pilots at four feedback observation rates.
 
 ## Environment and data
 
@@ -92,3 +92,38 @@ Seed 453 selected 100 tracks and drew 100 user sessions each round for 100 round
 | Random | 1,817.891 | 7,181 |
 
 The 12 regression tests cover calibration, catalog-limited oracle rewards, carousel updates, and upstream policy corrections. The two same-seed smoke runs matched for the user schedule, diagnostics, regret curves, and plot. The pilot and verifier checked regret against round-level oracle and reward totals. The synthetic environment shares Linear TS's logistic form, which may favor that learner with enough feedback. The ordering is specific to this single-seed simulation. [Plot](results/kgrec/track-baseline/cumulative_regret.png) · [Aggregate results](results/kgrec/track-baseline/summary.json) · [Per-round diagnostics](results/kgrec/track-baseline/per_round.json)
+
+## Run the sparse feedback pilot
+
+`--feedback-rate` accepts values from 0 to 1 and defaults to 1. The original cascade determines eligibility through the first click or through the first three slots on a no-click row. A separate per-policy stream independently retains each eligible positive or zero label with probability `q`. The TS policies receive a Boolean observation mask and labels with every hidden or unseen slot replaced by a sentinel. They train only on observed entries. Realized regret uses the original session reward even when the positive label is hidden. At `q = 0`, both learners retain their initial state. Each run saves counts and retention rates by label type alongside regret. [Method and verification](log/2026-12-09-04.md)
+
+The following commands use the checked-in [calibration](results/kgrec/track-calibration.json) and its matching preprocessed features. The four rates share the saved Milestone 2 pilot's catalog, schedule, and original RNG seeds. Use fresh output paths under `results/local/` for reruns.
+
+```bash
+export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+.venv/bin/python -W error::RuntimeWarning -m unittest discover -s tests -v
+
+smoke=results/local/sparse-feedback-smoke
+for spec in 0:q000 1:q100 .25:q025 .25:q025-repeat; do
+  .venv/bin/python -W error::RuntimeWarning -m experiments.kgrec_baseline \
+    --catalog-size 24 --users-per-round 8 --rounds 5 --seed 453 \
+    --feedback-rate "${spec%:*}" --output "$smoke/${spec#*:}"
+done
+.venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py "$smoke/q100" \
+  --compare "$smoke/q000" --compare "$smoke/q025"
+.venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py "$smoke/q025" \
+  --repeat "$smoke/q025-repeat"
+
+pilot=results/local/sparse-feedback-pilot
+for spec in 1:q100 .5:q050 .25:q025 .1:q010; do
+  .venv/bin/python -W error::RuntimeWarning -m experiments.kgrec_baseline \
+    --catalog-size 100 --users-per-round 100 --rounds 100 --seed 453 \
+    --feedback-rate "${spec%:*}" --output "$pilot/${spec#*:}"
+done
+.venv/bin/python -W error::RuntimeWarning tests/verify_track_runs.py "$pilot/q100" \
+  --reference results/kgrec/track-baseline \
+  --compare "$pilot/q050" --compare "$pilot/q025" --compare "$pilot/q010"
+.venv/bin/python -W error::RuntimeWarning -m experiments.summarize_sparse_feedback "$pilot"
+```
+
+With the original local Milestone 2 smoke artifacts available, add `--reference results/kgrec/track-baseline-smoke` to the `q100` smoke verification. The recorded run passed this exact comparison as well as the comparison to the checked-in full pilot baseline. [Four-rate table](results/kgrec/sparse-feedback-pilot/comparison.md) · [Regret by round](results/kgrec/sparse-feedback-pilot/regret_by_round.png) · [Final regret by rate](results/kgrec/sparse-feedback-pilot/final_regret_by_rate.png)
