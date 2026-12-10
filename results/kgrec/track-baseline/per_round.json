@@ -1,0 +1,3102 @@
+[
+  {
+    "round": 1,
+    "oracle_expected_reward": 90.17910601460332,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.17910601460332,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 400,
+        "unexposed_slots": 729,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.17910601460332,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 372,
+        "unexposed_slots": 761,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 67,
+        "regret_increment": 23.17910601460332,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 756,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.2915463344994
+  },
+  {
+    "round": 2,
+    "oracle_expected_reward": 90.00128169638076,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.001281696380758,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 702,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 22.001281696380758,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 748,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.001281696380758,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 437,
+        "unexposed_slots": 684,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.39088592062478
+  },
+  {
+    "round": 3,
+    "oracle_expected_reward": 89.82669259134937,
+    "policies": {
+      "random": {
+        "realized_reward": 61,
+        "regret_increment": 28.82669259134937,
+        "eligible_positive_labels": 61,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 740,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 20.82669259134937,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 760,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.82669259134937,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 423,
+        "unexposed_slots": 704,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.44236617109102
+  },
+  {
+    "round": 4,
+    "oracle_expected_reward": 90.06603960711352,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.066039607113524,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 422,
+        "unexposed_slots": 699,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.066039607113524,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 415,
+        "unexposed_slots": 710,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.066039607113524,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 730,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.89773522454945
+  },
+  {
+    "round": 5,
+    "oracle_expected_reward": 89.92919090818471,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.929190908184708,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 782,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 69,
+        "regret_increment": 20.929190908184708,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 331,
+        "unexposed_slots": 800,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.929190908184708,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 763,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.18378016970078
+  },
+  {
+    "round": 6,
+    "oracle_expected_reward": 89.93280677430548,
+    "policies": {
+      "random": {
+        "realized_reward": 77,
+        "regret_increment": 12.932806774305476,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 432,
+        "unexposed_slots": 691,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 68,
+        "regret_increment": 21.932806774305476,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 775,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.932806774305476,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 361,
+        "unexposed_slots": 763,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.76439975185824
+  },
+  {
+    "round": 7,
+    "oracle_expected_reward": 90.05343333341744,
+    "policies": {
+      "random": {
+        "realized_reward": 64,
+        "regret_increment": 26.053433333417445,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 361,
+        "unexposed_slots": 775,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.053433333417445,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 373,
+        "unexposed_slots": 753,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 90,
+        "regret_increment": 0.05343333341744483,
+        "eligible_positive_labels": 90,
+        "eligible_zero_labels": 311,
+        "unexposed_slots": 799,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.12189590119736
+  },
+  {
+    "round": 8,
+    "oracle_expected_reward": 89.95524513574489,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.95524513574489,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 372,
+        "unexposed_slots": 756,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 73,
+        "regret_increment": 16.95524513574489,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 363,
+        "unexposed_slots": 764,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.955245135744889,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 408,
+        "unexposed_slots": 712,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.4020512694557
+  },
+  {
+    "round": 9,
+    "oracle_expected_reward": 90.10580398627985,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 14.105803986279852,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 406,
+        "unexposed_slots": 718,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.105803986279852,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 426,
+        "unexposed_slots": 690,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.1058039862798523,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 421,
+        "unexposed_slots": 692,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.02463742212903
+  },
+  {
+    "round": 10,
+    "oracle_expected_reward": 90.11351726147791,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 15.11351726147791,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 756,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 66,
+        "regret_increment": 24.11351726147791,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 373,
+        "unexposed_slots": 761,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.1135172614779094,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 754,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.58354665053908
+  },
+  {
+    "round": 11,
+    "oracle_expected_reward": 90.2490309349173,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.2490309349173,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 412,
+        "unexposed_slots": 709,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.2490309349173,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 374,
+        "unexposed_slots": 748,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.2490309349173,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 337,
+        "unexposed_slots": 783,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.8269877910595
+  },
+  {
+    "round": 12,
+    "oracle_expected_reward": 90.15707348599571,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.15707348599571,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 337,
+        "unexposed_slots": 795,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 71,
+        "regret_increment": 19.15707348599571,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 382,
+        "unexposed_slots": 747,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.15707348599571,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 800,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.85054963828966
+  },
+  {
+    "round": 13,
+    "oracle_expected_reward": 90.16256414902378,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.16256414902378,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 396,
+        "unexposed_slots": 735,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.16256414902378,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 759,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 2.1625641490237797,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 323,
+        "unexposed_slots": 789,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.69064437584002
+  },
+  {
+    "round": 14,
+    "oracle_expected_reward": 89.97048986814782,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.970489868147823,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 696,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.970489868147823,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 424,
+        "unexposed_slots": 698,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 2.9704898681478227,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 329,
+        "unexposed_slots": 784,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.90547194850444
+  },
+  {
+    "round": 15,
+    "oracle_expected_reward": 90.23989454027121,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 16.23989454027121,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 403,
+        "unexposed_slots": 723,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.239894540271209,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 739,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.239894540271209,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 729,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.72435860810059
+  },
+  {
+    "round": 16,
+    "oracle_expected_reward": 90.09520337507325,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.095203375073254,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 402,
+        "unexposed_slots": 725,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 14.095203375073254,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 398,
+        "unexposed_slots": 726,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.095203375073254,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 323,
+        "unexposed_slots": 795,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.08585831901104
+  },
+  {
+    "round": 17,
+    "oracle_expected_reward": 89.64715088490513,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.64715088490513,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 335,
+        "unexposed_slots": 793,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.64715088490513,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 360,
+        "unexposed_slots": 757,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.64715088490513,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 312,
+        "unexposed_slots": 807,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.51529977550813
+  },
+  {
+    "round": 18,
+    "oracle_expected_reward": 89.96218211706068,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.962182117060678,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 437,
+        "unexposed_slots": 688,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 10.962182117060678,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 804,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.962182117060678,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 391,
+        "unexposed_slots": 724,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.30400501869059
+  },
+  {
+    "round": 19,
+    "oracle_expected_reward": 90.39659842770499,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.396598427704987,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 392,
+        "unexposed_slots": 735,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.396598427704987,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 338,
+        "unexposed_slots": 787,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.396598427704987,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 805,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.87842887019659
+  },
+  {
+    "round": 20,
+    "oracle_expected_reward": 89.93926901149997,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.939269011499974,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 435,
+        "unexposed_slots": 694,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.939269011499974,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 327,
+        "unexposed_slots": 788,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 3.9392690114999738,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 757,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.49336034275831
+  },
+  {
+    "round": 21,
+    "oracle_expected_reward": 89.98199421009994,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 11.981994210099941,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 370,
+        "unexposed_slots": 752,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.981994210099941,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 352,
+        "unexposed_slots": 764,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 89,
+        "regret_increment": 0.9819942100999413,
+        "eligible_positive_labels": 89,
+        "eligible_zero_labels": 340,
+        "unexposed_slots": 771,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.34155620974936
+  },
+  {
+    "round": 22,
+    "oracle_expected_reward": 90.19560419225803,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.19560419225803,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 409,
+        "unexposed_slots": 718,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 11.195604192258031,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 340,
+        "unexposed_slots": 781,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 5.195604192258031,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 406,
+        "unexposed_slots": 709,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.49833864515747
+  },
+  {
+    "round": 23,
+    "oracle_expected_reward": 90.27689969825515,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.27689969825515,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 729,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.27689969825515,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 774,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.27689969825515,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 325,
+        "unexposed_slots": 791,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.66871389421736
+  },
+  {
+    "round": 24,
+    "oracle_expected_reward": 89.87113695653082,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.87113695653082,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 744,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.871136956530819,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 364,
+        "unexposed_slots": 760,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.871136956530819,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 732,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.45718792028195
+  },
+  {
+    "round": 25,
+    "oracle_expected_reward": 89.96190998378336,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.961909983783357,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 768,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.961909983783357,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 382,
+        "unexposed_slots": 740,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 89,
+        "regret_increment": 0.9619099837833573,
+        "eligible_positive_labels": 89,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 724,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.39947205454575
+  },
+  {
+    "round": 26,
+    "oracle_expected_reward": 90.30630250435917,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.306302504359167,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 770,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.306302504359167,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 352,
+        "unexposed_slots": 770,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.3063025043591665,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 302,
+        "unexposed_slots": 815,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.14992565351493
+  },
+  {
+    "round": 27,
+    "oracle_expected_reward": 89.97092133928078,
+    "policies": {
+      "random": {
+        "realized_reward": 64,
+        "regret_increment": 25.97092133928078,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 751,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.970921339280778,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 353,
+        "unexposed_slots": 771,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.970921339280778,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 379,
+        "unexposed_slots": 736,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.06846826096945
+  },
+  {
+    "round": 28,
+    "oracle_expected_reward": 89.78946925194992,
+    "policies": {
+      "random": {
+        "realized_reward": 60,
+        "regret_increment": 29.789469251949924,
+        "eligible_positive_labels": 60,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 796,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.7894692519499245,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 748,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 2.7894692519499245,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 365,
+        "unexposed_slots": 748,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.8431284158198
+  },
+  {
+    "round": 29,
+    "oracle_expected_reward": 89.91406511552867,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.914065115528672,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 757,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 10.914065115528672,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 808,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.914065115528672,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 325,
+        "unexposed_slots": 790,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.19349982410863
+  },
+  {
+    "round": 30,
+    "oracle_expected_reward": 89.95935987342286,
+    "policies": {
+      "random": {
+        "realized_reward": 64,
+        "regret_increment": 25.959359873422855,
+        "eligible_positive_labels": 64,
+        "eligible_zero_labels": 403,
+        "unexposed_slots": 733,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.959359873422855,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 806,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 3.959359873422855,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 339,
+        "unexposed_slots": 775,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.79233208766034
+  },
+  {
+    "round": 31,
+    "oracle_expected_reward": 90.18078970556438,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 20.18078970556438,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 813,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.180789705564379,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 264,
+        "unexposed_slots": 852,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 2.1807897055643792,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 311,
+        "unexposed_slots": 801,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.04053753143086
+  },
+  {
+    "round": 32,
+    "oracle_expected_reward": 89.61254416563108,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.61254416563108,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 758,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.612544165631078,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 306,
+        "unexposed_slots": 820,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.612544165631078,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 341,
+        "unexposed_slots": 774,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.23698747679855
+  },
+  {
+    "round": 33,
+    "oracle_expected_reward": 90.34535170306275,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.345351703062747,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 746,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.345351703062747,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 314,
+        "unexposed_slots": 808,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 90,
+        "regret_increment": 0.34535170306274665,
+        "eligible_positive_labels": 90,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 766,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.28683780951728
+  },
+  {
+    "round": 34,
+    "oracle_expected_reward": 89.96812138186507,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.968121381865075,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 741,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.968121381865075,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 325,
+        "unexposed_slots": 793,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.968121381865075,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 297,
+        "unexposed_slots": 821,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.33560714087135
+  },
+  {
+    "round": 35,
+    "oracle_expected_reward": 89.7425688473883,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 20.7425688473883,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 388,
+        "unexposed_slots": 743,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.742568847388299,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 350,
+        "unexposed_slots": 775,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 3.7425688473882985,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 329,
+        "unexposed_slots": 785,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.4136077603463
+  },
+  {
+    "round": 36,
+    "oracle_expected_reward": 89.81605215644332,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 21.81605215644332,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 757,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.81605215644332,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 321,
+        "unexposed_slots": 803,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.81605215644332,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 330,
+        "unexposed_slots": 788,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.35136013424844
+  },
+  {
+    "round": 37,
+    "oracle_expected_reward": 90.19565735320266,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 16.195657353202662,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 741,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 5.195657353202662,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 330,
+        "unexposed_slots": 785,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.1956573532026624,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 316,
+        "unexposed_slots": 797,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.42629598216821
+  },
+  {
+    "round": 38,
+    "oracle_expected_reward": 89.73271288905016,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.732712889050163,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 397,
+        "unexposed_slots": 727,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.732712889050163,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 308,
+        "unexposed_slots": 810,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 2.7327128890501626,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 745,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.99955913469965
+  },
+  {
+    "round": 39,
+    "oracle_expected_reward": 89.61073332633033,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.610733326330333,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 735,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.610733326330333,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 336,
+        "unexposed_slots": 786,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.610733326330333,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 341,
+        "unexposed_slots": 782,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.93846183521767
+  },
+  {
+    "round": 40,
+    "oracle_expected_reward": 89.86027335717037,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 23.86027335717037,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 393,
+        "unexposed_slots": 741,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.860273357170371,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 803,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.860273357170371,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 324,
+        "unexposed_slots": 791,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.43733118542944
+  },
+  {
+    "round": 41,
+    "oracle_expected_reward": 90.11259571667576,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 12.112595716675756,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 386,
+        "unexposed_slots": 736,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.112595716675756,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 307,
+        "unexposed_slots": 818,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 92,
+        "regret_increment": -1.8874042833242441,
+        "eligible_positive_labels": 92,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 754,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.32206699701867
+  },
+  {
+    "round": 42,
+    "oracle_expected_reward": 89.81548401221491,
+    "policies": {
+      "random": {
+        "realized_reward": 65,
+        "regret_increment": 24.81548401221491,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 380,
+        "unexposed_slots": 755,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.81548401221491,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 338,
+        "unexposed_slots": 781,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.81548401221491,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 345,
+        "unexposed_slots": 774,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.1852423989066
+  },
+  {
+    "round": 43,
+    "oracle_expected_reward": 89.63785444138998,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.637854441389976,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 417,
+        "unexposed_slots": 710,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.637854441389976,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 755,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.637854441389976,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 353,
+        "unexposed_slots": 765,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.52173267148216
+  },
+  {
+    "round": 44,
+    "oracle_expected_reward": 90.29435428681717,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.294354286817168,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 400,
+        "unexposed_slots": 729,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.294354286817168,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 342,
+        "unexposed_slots": 784,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 5.294354286817168,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 333,
+        "unexposed_slots": 782,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.95222264887653
+  },
+  {
+    "round": 45,
+    "oracle_expected_reward": 90.27498087208775,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 15.274980872087752,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 757,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.2749808720877525,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 343,
+        "unexposed_slots": 774,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.2749808720877525,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 739,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.80276604118485
+  },
+  {
+    "round": 46,
+    "oracle_expected_reward": 90.01449666873796,
+    "policies": {
+      "random": {
+        "realized_reward": 67,
+        "regret_increment": 23.014496668737962,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 776,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.014496668737962,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 334,
+        "unexposed_slots": 789,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.014496668737962,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 319,
+        "unexposed_slots": 799,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.31002591990489
+  },
+  {
+    "round": 47,
+    "oracle_expected_reward": 90.08618793355913,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.08618793355913,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 321,
+        "unexposed_slots": 807,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.086187933559131,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 772,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.086187933559131,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 414,
+        "unexposed_slots": 708,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.10480537463728
+  },
+  {
+    "round": 48,
+    "oracle_expected_reward": 90.13546623214499,
+    "policies": {
+      "random": {
+        "realized_reward": 77,
+        "regret_increment": 13.135466232144992,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 409,
+        "unexposed_slots": 714,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.135466232144992,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 752,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.135466232144992,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 465,
+        "unexposed_slots": 653,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.99708321419133
+  },
+  {
+    "round": 49,
+    "oracle_expected_reward": 89.89895349675636,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 15.898953496756363,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 732,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.898953496756363,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 401,
+        "unexposed_slots": 721,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.898953496756363,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 365,
+        "unexposed_slots": 755,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.91192968436616
+  },
+  {
+    "round": 50,
+    "oracle_expected_reward": 90.26647639908043,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.266476399080432,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 405,
+        "unexposed_slots": 716,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.266476399080432,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 332,
+        "unexposed_slots": 784,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.266476399080432,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 371,
+        "unexposed_slots": 743,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.97285743618512
+  },
+  {
+    "round": 51,
+    "oracle_expected_reward": 90.12457158242329,
+    "policies": {
+      "random": {
+        "realized_reward": 67,
+        "regret_increment": 23.124571582423286,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 430,
+        "unexposed_slots": 703,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.124571582423286,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 374,
+        "unexposed_slots": 749,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.124571582423286,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 404,
+        "unexposed_slots": 713,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.32801870483158
+  },
+  {
+    "round": 52,
+    "oracle_expected_reward": 89.97935944785198,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.979359447851976,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 438,
+        "unexposed_slots": 692,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.979359447851976,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 339,
+        "unexposed_slots": 783,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 90,
+        "regret_increment": -0.020640552148023517,
+        "eligible_positive_labels": 90,
+        "eligible_zero_labels": 375,
+        "unexposed_slots": 735,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.41393388678627
+  },
+  {
+    "round": 53,
+    "oracle_expected_reward": 89.52754944221707,
+    "policies": {
+      "random": {
+        "realized_reward": 65,
+        "regret_increment": 24.527549442217065,
+        "eligible_positive_labels": 65,
+        "eligible_zero_labels": 362,
+        "unexposed_slots": 773,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.527549442217065,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 800,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.527549442217065,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 323,
+        "unexposed_slots": 795,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.82207669733849
+  },
+  {
+    "round": 54,
+    "oracle_expected_reward": 90.10206812442858,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 14.102068124428584,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 397,
+        "unexposed_slots": 727,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.102068124428584,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 297,
+        "unexposed_slots": 817,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.102068124428584,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 331,
+        "unexposed_slots": 787,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.8828744579151
+  },
+  {
+    "round": 55,
+    "oracle_expected_reward": 89.98102173761691,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.981021737616913,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 773,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 10.981021737616913,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 361,
+        "unexposed_slots": 760,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.981021737616913,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 274,
+        "unexposed_slots": 851,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.17192423252627
+  },
+  {
+    "round": 56,
+    "oracle_expected_reward": 89.8058841382774,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.805884138277406,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 395,
+        "unexposed_slots": 730,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.805884138277406,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 756,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.805884138277406,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 319,
+        "unexposed_slots": 799,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.59759963724078
+  },
+  {
+    "round": 57,
+    "oracle_expected_reward": 90.24634095597095,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 24.24634095597095,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 435,
+        "unexposed_slots": 699,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.24634095597095,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 319,
+        "unexposed_slots": 795,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.24634095597095,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 311,
+        "unexposed_slots": 807,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.30569778307834
+  },
+  {
+    "round": 58,
+    "oracle_expected_reward": 89.72571819459748,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 23.725718194597476,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 747,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.725718194597476,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 334,
+        "unexposed_slots": 786,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.725718194597476,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 766,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.1081225471138
+  },
+  {
+    "round": 59,
+    "oracle_expected_reward": 90.07238165847588,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.072381658475877,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 414,
+        "unexposed_slots": 718,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.072381658475877,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 330,
+        "unexposed_slots": 788,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.0723816584758765,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 337,
+        "unexposed_slots": 776,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.64719775555236
+  },
+  {
+    "round": 60,
+    "oracle_expected_reward": 90.02504628457952,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.025046284579517,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 408,
+        "unexposed_slots": 713,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.025046284579517,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 714,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.025046284579517,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 304,
+        "unexposed_slots": 814,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.00391452340244
+  },
+  {
+    "round": 61,
+    "oracle_expected_reward": 90.19202193974625,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.192021939746255,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 334,
+        "unexposed_slots": 795,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.192021939746255,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 299,
+        "unexposed_slots": 823,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.192021939746255,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 275,
+        "unexposed_slots": 841,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.88725203083818
+  },
+  {
+    "round": 62,
+    "oracle_expected_reward": 90.29819635153193,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.298196351531928,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 446,
+        "unexposed_slots": 681,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.298196351531928,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 337,
+        "unexposed_slots": 781,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.298196351531928,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 279,
+        "unexposed_slots": 843,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.9274481827369
+  },
+  {
+    "round": 63,
+    "oracle_expected_reward": 89.95296265668532,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.952962656685315,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 380,
+        "unexposed_slots": 750,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.952962656685315,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 269,
+        "unexposed_slots": 847,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 1.9529626566853153,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 334,
+        "unexposed_slots": 778,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.57714694321206
+  },
+  {
+    "round": 64,
+    "oracle_expected_reward": 90.11354416622635,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.113544166226347,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 346,
+        "unexposed_slots": 785,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 90,
+        "regret_increment": 0.11354416622634744,
+        "eligible_positive_labels": 90,
+        "eligible_zero_labels": 309,
+        "unexposed_slots": 801,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 90,
+        "regret_increment": 0.11354416622634744,
+        "eligible_positive_labels": 90,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 744,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.71445927033834
+  },
+  {
+    "round": 65,
+    "oracle_expected_reward": 89.84577020607729,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.84577020607729,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 413,
+        "unexposed_slots": 711,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.84577020607729,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 762,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 76,
+        "regret_increment": 13.84577020607729,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 363,
+        "unexposed_slots": 761,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.77315512088305
+  },
+  {
+    "round": 66,
+    "oracle_expected_reward": 90.06928754117767,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.069287541177673,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 753,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.0692875411776726,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 347,
+        "unexposed_slots": 770,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.0692875411776726,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 343,
+        "unexposed_slots": 771,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.2683626046356
+  },
+  {
+    "round": 67,
+    "oracle_expected_reward": 90.40992979437412,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 16.409929794374122,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 379,
+        "unexposed_slots": 747,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 13.409929794374122,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 355,
+        "unexposed_slots": 768,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 2.409929794374122,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 389,
+        "unexposed_slots": 723,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.0900759162988
+  },
+  {
+    "round": 68,
+    "oracle_expected_reward": 89.92243395795126,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.922433957951256,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 390,
+        "unexposed_slots": 739,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.922433957951256,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 805,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 10.922433957951256,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 355,
+        "unexposed_slots": 766,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.88442502442118
+  },
+  {
+    "round": 69,
+    "oracle_expected_reward": 89.90206726383794,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.902067263837935,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 391,
+        "unexposed_slots": 737,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 79,
+        "regret_increment": 10.902067263837935,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 330,
+        "unexposed_slots": 791,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.902067263837935,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 289,
+        "unexposed_slots": 829,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.75213337656827
+  },
+  {
+    "round": 70,
+    "oracle_expected_reward": 89.91434927825082,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.914349278250825,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 401,
+        "unexposed_slots": 723,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.914349278250825,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 299,
+        "unexposed_slots": 818,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.914349278250825,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 389,
+        "unexposed_slots": 729,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.92992004436164
+  },
+  {
+    "round": 71,
+    "oracle_expected_reward": 89.9781264120149,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 17.978126412014902,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 417,
+        "unexposed_slots": 711,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.978126412014902,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 359,
+        "unexposed_slots": 761,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.978126412014902,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 251,
+        "unexposed_slots": 865,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.70108043472838
+  },
+  {
+    "round": 72,
+    "oracle_expected_reward": 89.93929234153875,
+    "policies": {
+      "random": {
+        "realized_reward": 74,
+        "regret_increment": 15.939292341538746,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 344,
+        "unexposed_slots": 782,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.939292341538746,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 299,
+        "unexposed_slots": 818,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.939292341538746,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 339,
+        "unexposed_slots": 779,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.81053465027907
+  },
+  {
+    "round": 73,
+    "oracle_expected_reward": 90.08827427434089,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.08827427434089,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 377,
+        "unexposed_slots": 751,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 15.08827427434089,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 315,
+        "unexposed_slots": 810,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.08827427434089,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 772,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.81611641664944
+  },
+  {
+    "round": 74,
+    "oracle_expected_reward": 90.19968111318492,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 21.199681113184923,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 746,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 8.199681113184923,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 373,
+        "unexposed_slots": 745,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 16.199681113184923,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 316,
+        "unexposed_slots": 810,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.2663865208591
+  },
+  {
+    "round": 75,
+    "oracle_expected_reward": 89.9134529475124,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 13.913452947512397,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 429,
+        "unexposed_slots": 695,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.913452947512397,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 302,
+        "unexposed_slots": 817,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.913452947512397,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 376,
+        "unexposed_slots": 740,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.79702086686741
+  },
+  {
+    "round": 76,
+    "oracle_expected_reward": 90.21591575239191,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.215915752391908,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 407,
+        "unexposed_slots": 714,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 91,
+        "regret_increment": -0.7840842476080923,
+        "eligible_positive_labels": 91,
+        "eligible_zero_labels": 332,
+        "unexposed_slots": 777,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.2159157523919077,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 341,
+        "unexposed_slots": 772,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.83608468326025
+  },
+  {
+    "round": 77,
+    "oracle_expected_reward": 90.18435896275804,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 19.18435896275804,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 391,
+        "unexposed_slots": 738,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 9.18435896275804,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 287,
+        "unexposed_slots": 832,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 91,
+        "regret_increment": -0.81564103724196,
+        "eligible_positive_labels": 91,
+        "eligible_zero_labels": 319,
+        "unexposed_slots": 790,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.56335908954279
+  },
+  {
+    "round": 78,
+    "oracle_expected_reward": 89.76649575581123,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.766495755811235,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 357,
+        "unexposed_slots": 773,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.766495755811235,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 806,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.766495755811235,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 382,
+        "unexposed_slots": 735,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.5322922972141
+  },
+  {
+    "round": 79,
+    "oracle_expected_reward": 90.26798593380211,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 24.26798593380211,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 390,
+        "unexposed_slots": 744,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.267985933802109,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 313,
+        "unexposed_slots": 801,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 4.267985933802109,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 351,
+        "unexposed_slots": 763,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.72624162399961
+  },
+  {
+    "round": 80,
+    "oracle_expected_reward": 90.05148663437292,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 17.05148663437292,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 402,
+        "unexposed_slots": 725,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 5.051486634372921,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 320,
+        "unexposed_slots": 795,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.051486634372921,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 396,
+        "unexposed_slots": 720,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.92701906908282
+  },
+  {
+    "round": 81,
+    "oracle_expected_reward": 89.89918698730595,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 19.899186987305953,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 392,
+        "unexposed_slots": 738,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 11.899186987305953,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 291,
+        "unexposed_slots": 831,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 3.899186987305953,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 367,
+        "unexposed_slots": 747,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.23722236417598
+  },
+  {
+    "round": 82,
+    "oracle_expected_reward": 89.87517285613369,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.875172856133688,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 421,
+        "unexposed_slots": 706,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.875172856133688,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 339,
+        "unexposed_slots": 777,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.875172856133688,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 355,
+        "unexposed_slots": 770,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.23425215084572
+  },
+  {
+    "round": 83,
+    "oracle_expected_reward": 89.62974572147024,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 11.629745721470243,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 383,
+        "unexposed_slots": 739,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.629745721470243,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 768,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.629745721470243,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 353,
+        "unexposed_slots": 762,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.91581196305123
+  },
+  {
+    "round": 84,
+    "oracle_expected_reward": 89.90980739472187,
+    "policies": {
+      "random": {
+        "realized_reward": 67,
+        "regret_increment": 22.909807394721867,
+        "eligible_positive_labels": 67,
+        "eligible_zero_labels": 433,
+        "unexposed_slots": 700,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 9.909807394721867,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 333,
+        "unexposed_slots": 787,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 3.9098073947218666,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 324,
+        "unexposed_slots": 790,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.1080460390904
+  },
+  {
+    "round": 85,
+    "oracle_expected_reward": 90.01164844712837,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.011648447128366,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 406,
+        "unexposed_slots": 726,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 2.0116484471283655,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 283,
+        "unexposed_slots": 829,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 3.0116484471283655,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 308,
+        "unexposed_slots": 805,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.29831366136233
+  },
+  {
+    "round": 86,
+    "oracle_expected_reward": 89.82398211165085,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 21.82398211165085,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 438,
+        "unexposed_slots": 694,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 74,
+        "regret_increment": 15.82398211165085,
+        "eligible_positive_labels": 74,
+        "eligible_zero_labels": 393,
+        "unexposed_slots": 733,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.82398211165085,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 322,
+        "unexposed_slots": 797,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.12359752676663
+  },
+  {
+    "round": 87,
+    "oracle_expected_reward": 89.82642225954224,
+    "policies": {
+      "random": {
+        "realized_reward": 71,
+        "regret_increment": 18.82642225954224,
+        "eligible_positive_labels": 71,
+        "eligible_zero_labels": 415,
+        "unexposed_slots": 714,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 6.826422259542241,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 289,
+        "unexposed_slots": 828,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 89,
+        "regret_increment": 0.826422259542241,
+        "eligible_positive_labels": 89,
+        "eligible_zero_labels": 420,
+        "unexposed_slots": 691,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.79804636369668
+  },
+  {
+    "round": 88,
+    "oracle_expected_reward": 89.21643153025224,
+    "policies": {
+      "random": {
+        "realized_reward": 69,
+        "regret_increment": 20.216431530252237,
+        "eligible_positive_labels": 69,
+        "eligible_zero_labels": 400,
+        "unexposed_slots": 731,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.216431530252237,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 369,
+        "unexposed_slots": 756,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 75,
+        "regret_increment": 14.216431530252237,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 339,
+        "unexposed_slots": 786,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.01909460671742
+  },
+  {
+    "round": 89,
+    "oracle_expected_reward": 90.4228235947407,
+    "policies": {
+      "random": {
+        "realized_reward": 66,
+        "regret_increment": 24.422823594740706,
+        "eligible_positive_labels": 66,
+        "eligible_zero_labels": 394,
+        "unexposed_slots": 740,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 89,
+        "regret_increment": 1.4228235947407057,
+        "eligible_positive_labels": 89,
+        "eligible_zero_labels": 381,
+        "unexposed_slots": 730,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.422823594740706,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 378,
+        "unexposed_slots": 738,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.72786473825607
+  },
+  {
+    "round": 90,
+    "oracle_expected_reward": 89.98945250479528,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.989452504795281,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 389,
+        "unexposed_slots": 736,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.989452504795281,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 332,
+        "unexposed_slots": 787,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 5.989452504795281,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 354,
+        "unexposed_slots": 762,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.02676989370231
+  },
+  {
+    "round": 91,
+    "oracle_expected_reward": 90.11507832263021,
+    "policies": {
+      "random": {
+        "realized_reward": 78,
+        "regret_increment": 12.115078322630211,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 450,
+        "unexposed_slots": 672,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 9.115078322630211,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 319,
+        "unexposed_slots": 800,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.115078322630211,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 366,
+        "unexposed_slots": 751,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.8828151103292
+  },
+  {
+    "round": 92,
+    "oracle_expected_reward": 89.3582046176246,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.358204617624594,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 478,
+        "unexposed_slots": 647,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.358204617624594,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 288,
+        "unexposed_slots": 835,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 1.3582046176245939,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 430,
+        "unexposed_slots": 682,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 72.00490455473921
+  },
+  {
+    "round": 93,
+    "oracle_expected_reward": 90.00202696181115,
+    "policies": {
+      "random": {
+        "realized_reward": 72,
+        "regret_increment": 18.002026961811154,
+        "eligible_positive_labels": 72,
+        "eligible_zero_labels": 387,
+        "unexposed_slots": 741,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 78,
+        "regret_increment": 12.002026961811154,
+        "eligible_positive_labels": 78,
+        "eligible_zero_labels": 315,
+        "unexposed_slots": 807,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 91,
+        "regret_increment": -0.9979730381888459,
+        "eligible_positive_labels": 91,
+        "eligible_zero_labels": 337,
+        "unexposed_slots": 772,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.55157735182662
+  },
+  {
+    "round": 94,
+    "oracle_expected_reward": 90.22471335100636,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 11.224713351006358,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 413,
+        "unexposed_slots": 708,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 93,
+        "regret_increment": -2.7752866489936423,
+        "eligible_positive_labels": 93,
+        "eligible_zero_labels": 315,
+        "unexposed_slots": 792,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 2.2247133510063577,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 384,
+        "unexposed_slots": 728,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.56656620795744
+  },
+  {
+    "round": 95,
+    "oracle_expected_reward": 90.02835039028594,
+    "policies": {
+      "random": {
+        "realized_reward": 70,
+        "regret_increment": 20.028350390285937,
+        "eligible_positive_labels": 70,
+        "eligible_zero_labels": 356,
+        "unexposed_slots": 774,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.028350390285937,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 308,
+        "unexposed_slots": 812,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.0283503902859366,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 368,
+        "unexposed_slots": 749,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.0665272492219
+  },
+  {
+    "round": 96,
+    "oracle_expected_reward": 90.02233329649027,
+    "policies": {
+      "random": {
+        "realized_reward": 76,
+        "regret_increment": 14.022333296490274,
+        "eligible_positive_labels": 76,
+        "eligible_zero_labels": 385,
+        "unexposed_slots": 739,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 83,
+        "regret_increment": 7.022333296490274,
+        "eligible_positive_labels": 83,
+        "eligible_zero_labels": 308,
+        "unexposed_slots": 809,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 84,
+        "regret_increment": 6.022333296490274,
+        "eligible_positive_labels": 84,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 768,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.98490062380444
+  },
+  {
+    "round": 97,
+    "oracle_expected_reward": 89.69684368465416,
+    "policies": {
+      "random": {
+        "realized_reward": 79,
+        "regret_increment": 10.696843684654155,
+        "eligible_positive_labels": 79,
+        "eligible_zero_labels": 411,
+        "unexposed_slots": 710,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 86,
+        "regret_increment": 3.696843684654155,
+        "eligible_positive_labels": 86,
+        "eligible_zero_labels": 317,
+        "unexposed_slots": 797,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 87,
+        "regret_increment": 2.696843684654155,
+        "eligible_positive_labels": 87,
+        "eligible_zero_labels": 356,
+        "unexposed_slots": 757,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.08111661758454
+  },
+  {
+    "round": 98,
+    "oracle_expected_reward": 90.0378909619559,
+    "policies": {
+      "random": {
+        "realized_reward": 68,
+        "regret_increment": 22.037890961955895,
+        "eligible_positive_labels": 68,
+        "eligible_zero_labels": 399,
+        "unexposed_slots": 733,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 80,
+        "regret_increment": 10.037890961955895,
+        "eligible_positive_labels": 80,
+        "eligible_zero_labels": 316,
+        "unexposed_slots": 804,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 88,
+        "regret_increment": 2.0378909619558954,
+        "eligible_positive_labels": 88,
+        "eligible_zero_labels": 267,
+        "unexposed_slots": 845,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 71.16083108301186
+  },
+  {
+    "round": 99,
+    "oracle_expected_reward": 89.67083310198639,
+    "policies": {
+      "random": {
+        "realized_reward": 73,
+        "regret_increment": 16.67083310198639,
+        "eligible_positive_labels": 73,
+        "eligible_zero_labels": 426,
+        "unexposed_slots": 701,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 82,
+        "regret_increment": 7.670833101986389,
+        "eligible_positive_labels": 82,
+        "eligible_zero_labels": 331,
+        "unexposed_slots": 787,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 81,
+        "regret_increment": 8.67083310198639,
+        "eligible_positive_labels": 81,
+        "eligible_zero_labels": 325,
+        "unexposed_slots": 794,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.53504494881568
+  },
+  {
+    "round": 100,
+    "oracle_expected_reward": 89.50262127260234,
+    "policies": {
+      "random": {
+        "realized_reward": 75,
+        "regret_increment": 14.50262127260234,
+        "eligible_positive_labels": 75,
+        "eligible_zero_labels": 348,
+        "unexposed_slots": 777,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 77,
+        "regret_increment": 12.50262127260234,
+        "eligible_positive_labels": 77,
+        "eligible_zero_labels": 322,
+        "unexposed_slots": 801,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 85,
+        "regret_increment": 4.50262127260234,
+        "eligible_positive_labels": 85,
+        "eligible_zero_labels": 322,
+        "unexposed_slots": 793,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 70.79891885598484
+  }
+]

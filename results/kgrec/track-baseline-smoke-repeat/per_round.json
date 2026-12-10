@@ -1,0 +1,157 @@
+[
+  {
+    "round": 1,
+    "oracle_expected_reward": 6.675439210794256,
+    "policies": {
+      "random": {
+        "realized_reward": 4,
+        "regret_increment": 2.6754392107942557,
+        "eligible_positive_labels": 4,
+        "eligible_zero_labels": 20,
+        "unexposed_slots": 72,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 7,
+        "regret_increment": -0.32456078920574427,
+        "eligible_positive_labels": 7,
+        "eligible_zero_labels": 32,
+        "unexposed_slots": 57,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 6,
+        "regret_increment": 0.6754392107942557,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 38,
+        "unexposed_slots": 52,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 5.934548533606825
+  },
+  {
+    "round": 2,
+    "oracle_expected_reward": 7.033706044297302,
+    "policies": {
+      "random": {
+        "realized_reward": 6,
+        "regret_increment": 1.0337060442973023,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 23,
+        "unexposed_slots": 67,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 6,
+        "regret_increment": 1.0337060442973023,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 35,
+        "unexposed_slots": 55,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 6,
+        "regret_increment": 1.0337060442973023,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 41,
+        "unexposed_slots": 49,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 6.335387353706624
+  },
+  {
+    "round": 3,
+    "oracle_expected_reward": 6.913507957200262,
+    "policies": {
+      "random": {
+        "realized_reward": 5,
+        "regret_increment": 1.9135079572002622,
+        "eligible_positive_labels": 5,
+        "eligible_zero_labels": 35,
+        "unexposed_slots": 56,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 5,
+        "regret_increment": 1.9135079572002622,
+        "eligible_positive_labels": 5,
+        "eligible_zero_labels": 10,
+        "unexposed_slots": 81,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 6,
+        "regret_increment": 0.9135079572002622,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 40,
+        "unexposed_slots": 50,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 6.194006187179522
+  },
+  {
+    "round": 4,
+    "oracle_expected_reward": 6.778540439604684,
+    "policies": {
+      "random": {
+        "realized_reward": 4,
+        "regret_increment": 2.7785404396046838,
+        "eligible_positive_labels": 4,
+        "eligible_zero_labels": 20,
+        "unexposed_slots": 72,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 6,
+        "regret_increment": 0.7785404396046838,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 32,
+        "unexposed_slots": 58,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 6,
+        "regret_increment": 0.7785404396046838,
+        "eligible_positive_labels": 6,
+        "eligible_zero_labels": 26,
+        "unexposed_slots": 64,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 6.013632623453066
+  },
+  {
+    "round": 5,
+    "oracle_expected_reward": 6.778073592324796,
+    "policies": {
+      "random": {
+        "realized_reward": 7,
+        "regret_increment": -0.22192640767520366,
+        "eligible_positive_labels": 7,
+        "eligible_zero_labels": 33,
+        "unexposed_slots": 56,
+        "imputed_labels": 0
+      },
+      "ts-seg-pessimistic": {
+        "realized_reward": 7,
+        "regret_increment": -0.22192640767520366,
+        "eligible_positive_labels": 7,
+        "eligible_zero_labels": 43,
+        "unexposed_slots": 46,
+        "imputed_labels": 0
+      },
+      "ts-lin-pessimistic": {
+        "realized_reward": 4,
+        "regret_increment": 2.7780735923247963,
+        "eligible_positive_labels": 4,
+        "eligible_zero_labels": 34,
+        "unexposed_slots": 58,
+        "imputed_labels": 0
+      }
+    },
+    "random_carousel_expected_reward": 6.18581615864381
+  }
+]

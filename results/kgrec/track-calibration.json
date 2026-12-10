@@ -1,0 +1,45 @@
+{
+  "method": "exact full eligible pool, chunked bisection",
+  "features_sha256": "622fdec4e8704fd6498350b6f03a17306b9b07027a1a5396c018036cec6a13a9",
+  "chunk_users": 128,
+  "quantile_method": "nearest observation",
+  "users": 5199,
+  "zero_taste_users": 0,
+  "eligible_tracks": 7428,
+  "excluded_zero_feature_tracks": 1212,
+  "calibration_pairs": 38618172,
+  "alpha": 2.772588722239781,
+  "intercept": -3.376894094981253,
+  "odds_ratio_for_half_point": 4.0,
+  "target_mean_probability": 0.1,
+  "achieved_mean_probability": 0.09999999992607925,
+  "absolute_calibration_error": 7.392075840328971e-11,
+  "similarity_quantiles": {
+    "min": 0.0,
+    "p10": 0.12349303017680978,
+    "median": 0.39653501235563043,
+    "p90": 0.6325290851840663,
+    "max": 0.950943340771065
+  },
+  "fraction_zero_similarity": 0.0029601349333676385,
+  "probability_quantiles": {
+    "min": 0.03302543739402061,
+    "p10": 0.045891446129333525,
+    "median": 0.09300652603840445,
+    "p90": 0.16477075513288203,
+    "max": 0.32293432277507667
+  },
+  "heldout_ranking": {
+    "seed": 453,
+    "heldout_positives": 148218,
+    "eligible_heldout_positives": 138932,
+    "compared_users": 5199,
+    "pairs": 138932,
+    "coverage": 0.9373490399276742,
+    "wins": 110728,
+    "ties": 33,
+    "losses": 28171,
+    "win_rate_half_credit_for_ties": 0.7971129761322086
+  },
+  "elapsed_seconds": 4.389134416999999
+}

@@ -1,0 +1,38 @@
+{
+  "upstream_commit": "d98ff3b7dd1e19e102f52de147e53ae6339b9f5a",
+  "seed": 453,
+  "user_pool": "small",
+  "user_csv": {
+    "filename": "user_features_small.csv",
+    "md5": "7fd8ae68608d583f3014eca19eb7d486"
+  },
+  "playlist_csv": {
+    "filename": "playlist_features.csv",
+    "md5": "5b8f1e07a91186e5d7e9546f9fd4bb66"
+  },
+  "upstream_args": {
+    "policies": "random,ts-seg-pessimistic,ts-lin-pessimistic",
+    "n_recos": 12,
+    "l_init": 3,
+    "n_users_per_round": 9,
+    "n_rounds": 100,
+    "print_every": 10
+  },
+  "runtime": {
+    "python": "3.9.6",
+    "platform": "macOS-26.2-arm64-arm-64bit",
+    "packages": {
+      "numpy": "2.0.2",
+      "pandas": "2.3.3",
+      "scipy": "1.13.1",
+      "matplotlib": "3.9.4"
+    },
+    "threads": {
+      "OPENBLAS_NUM_THREADS": "1",
+      "VECLIB_MAXIMUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1"
+    }
+  },
+  "user_profiles": 9,
+  "playlists": 862
+}

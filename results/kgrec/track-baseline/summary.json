@@ -1,0 +1,33 @@
+{
+  "random": {
+    "final_cumulative_regret": 1817.8910363929128,
+    "realized_reward": 7181,
+    "eligible_positive_labels": 7181,
+    "eligible_zero_labels": 39225,
+    "unexposed_slots": 73594,
+    "imputed_labels": 0
+  },
+  "ts-seg-pessimistic": {
+    "final_cumulative_regret": 1024.8910363929133,
+    "realized_reward": 7974,
+    "eligible_positive_labels": 7974,
+    "eligible_zero_labels": 33918,
+    "unexposed_slots": 78108,
+    "imputed_labels": 0
+  },
+  "ts-lin-pessimistic": {
+    "final_cumulative_regret": 625.8910363929134,
+    "realized_reward": 8373,
+    "eligible_positive_labels": 8373,
+    "eligible_zero_labels": 34923,
+    "unexposed_slots": 76704,
+    "imputed_labels": 0
+  },
+  "environment": {
+    "catalog_mean_pair_probability": 0.09920819834684658,
+    "mean_oracle_expected_reward_per_session": 0.8998891036392913,
+    "mean_random_carousel_expected_reward_per_session": 0.714152184715061,
+    "repeated_draws_beyond_first_per_round_total": 102,
+    "elapsed_seconds_before_writing": 3.517149417
+  }
+}
